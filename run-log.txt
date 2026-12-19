@@ -1,50 +1,101 @@
-$ python3 validate.py
-HubSpot field map validation, dummy export only. Spec check, not a live portal.
+HubSpot to Salesforce field map validation, dummy export only.
+Spec check, not a live portal or org.
 
-Rows checked: 12  Passed: 4  Failed: 8
+Rows checked: 32  Passed: 8  Failed: 24
 
-C01 ExampleCo Demo: PASS
-C02 SamplePay Demo: PASS
-C03 BigCorp Demo: PASS
-C04 TinyCo Demo: FAIL
+P01 ExampleCo Demo: PASS
+P02 P02 Demo Co: PASS
+P03 P03 Demo Co: PASS
+P04 P04 Demo Co: PASS
+P05 P05 Demo Co: PASS
+P06 P06 Demo Co: PASS
+P07 P07 Demo Co: PASS
+P08 P08 Demo Co: PASS
+F01 F01 Demo Co: FAIL
   - MQL below threshold: lead 20 needs 50, account 30 needs 60
-C05 RetailCo Demo: FAIL
+F02 F02 Demo Co: FAIL
   - bad lifecycle transition: lead to customer
-C06 ExistingCo Demo: FAIL
+F03 F03 Demo Co: FAIL
   - unowned lead at stage mql: no owner, no SLA clock
-C07 OptOutCo Demo: FAIL
-  - lead score mismatch: stored 30, spec recomputes 15
+F04 F04 Demo Co: FAIL
+  - wrong owner pool: wrong_pool, routing spec says emea_mm_pool
+F05 F05 Demo Co: FAIL
   - routed lead missing sla_due
-C08 RiskyCo Demo: FAIL
-  - wrong owner pool: wrong_pool, routing spec says emea_ent_pool
+F06 F06 Demo Co: FAIL
   - sequence attribution missing: sequence_name
   - sequence attribution missing: campaign_id
-C09 GuessCo Demo: FAIL
+F07 F07 Demo Co: FAIL
+  - illegal value for lifecycle_stage: 'partner'
   - unknown lifecycle stage: partner
-C10 NoEmail Demo: FAIL
+F08 F08 Demo Co: FAIL
   - missing required field: lead_score
-C11 OldSignal Demo: PASS
-C12 MidPay Demo: FAIL
-  - bad lifecycle transition: mql to lead
-exit code: 1
+F09 F09 Demo Co: FAIL
+  - recycle mql to lead without recycle_reason: undocumented demotion
+F10 F10 Demo Co: FAIL
+  - free email domain: gmail.com, no account to route to
+F11 F11 Demo Co: FAIL
+  - email domain otherco.invalid does not match company domain f11co.invalid
+F12 F12 Demo Co: FAIL
+  - segment mismatch: stored enterprise, employee band 51_200 derives mid-market
+  - wrong owner pool: emea_mm_pool, routing spec says emea_ent_pool
+F13 F13 Demo Co: FAIL
+  - illegal value for industry: 'crypto_casino'
+F14 F14 Demo Co: FAIL
+  - stale enrichment: 352 days old, limit 180
+F15 F15 Demo Co: FAIL
+  - low confidence enrichment at mql: 40 below 70
+F16 F16 Demo Co: FAIL
+  - MQL below threshold: lead 20 needs 50, account 100 needs 60
+  - opted out contact still in an outbound sequence
+F17 F17 Demo Co: FAIL
+  - invalid email at MQL or later: verification gate was bypassed
+F18 F18 Demo Co: FAIL
+  - lifecycle mismatch: HubSpot mql maps to Salesforce working, record says new
+F19 F19 Demo Co: FAIL
+  - disqualified in Salesforce without disqualified_reason
+F20 F20 Demo Co: FAIL
+  - date order broken: sql_date 2026-12-10 is before mql_date 2026-12-15
+F21 F21 Demo Co: FAIL
+  - closed lost without loss_reason: loss analysis impossible
+F22 F22 Demo Co: FAIL
+  - sync_status error: record is in the sync error queue
+F23 ExampleCo Demo: FAIL
+  - duplicate email: also on P01, dedupe before sync
+F24 ExampleCo Demo: FAIL
+  - possible duplicate person at same domain: also on P01
+Data quality report, dummy export only.
 
-$ python3 -m unittest discover -v
-test_account_score_mismatch_fails (test_validate.ValidateTests.test_account_score_mismatch_fails) ... ok
-test_backward_transition_fails (test_validate.ValidateTests.test_backward_transition_fails) ... ok
-test_clean_row_passes (test_validate.ValidateTests.test_clean_row_passes) ... ok
-test_dummy_export_pass_fail_split (test_validate.ValidateTests.test_dummy_export_pass_fail_split) ... ok
-test_lead_score_mismatch_fails (test_validate.ValidateTests.test_lead_score_mismatch_fails) ... ok
-test_missing_required_field_fails (test_validate.ValidateTests.test_missing_required_field_fails) ... ok
-test_mql_below_threshold_fails (test_validate.ValidateTests.test_mql_below_threshold_fails) ... ok
-test_non_sequence_source_skips_attribution (test_validate.ValidateTests.test_non_sequence_source_skips_attribution) ... ok
-test_routed_lead_without_sla_fails (test_validate.ValidateTests.test_routed_lead_without_sla_fails) ... ok
-test_sequence_attribution_missing_fails (test_validate.ValidateTests.test_sequence_attribution_missing_fails) ... ok
-test_stage_jump_fails (test_validate.ValidateTests.test_stage_jump_fails) ... ok
-test_unknown_lifecycle_stage_fails (test_validate.ValidateTests.test_unknown_lifecycle_stage_fails) ... ok
-test_unowned_mql_fails (test_validate.ValidateTests.test_unowned_mql_fails) ... ok
-test_wrong_owner_pool_fails (test_validate.ValidateTests.test_wrong_owner_pool_fails) ... ok
+Rows 32  Passed 8  Failed 24  Pass rate 25.0%  Grade F
+Field map fields: 47
+Duplicate rows: 2  Sync error rows: 1  Opted out rows: 1
 
-----------------------------------------------------------------------
-Ran 14 tests in 0.001s
+Completeness by reporting field:
+  email: 100.0%
+  domain: 100.0%
+  industry: 100.0%
+  employee_band: 100.0%
+  segment: 100.0%
+  region: 100.0%
+  lifecycle_stage: 100.0%
+  owner: 90.6%
+  original_source: 100.0%
+  signal_type: 93.8%
+  campaign_id: 90.6%
+  consent_status: 100.0%
+  email_verification: 100.0%
+  mql_date: 93.8%
+  sql_date: 21.9%
+  opp_amount: 12.5%
+  sync_status: 100.0%
 
-OK
+Top failure reasons:
+  2 x MQL below threshold
+  2 x wrong owner pool
+  2 x sequence attribution missing
+  1 x bad lifecycle transition
+  1 x unowned lead at stage mql
+  1 x routed lead missing sla_due
+  1 x illegal value for lifecycle_stage
+  1 x unknown lifecycle stage
+  1 x missing required field
+  1 x recycle mql to lead without recycle_reason
