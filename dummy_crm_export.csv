@@ -1,0 +1,13 @@
+contact_id,email,company,domain,lifecycle_stage,previous_lifecycle_stage,lead_score,account_score,segment,region,owner,sla_due,original_source,sequence_name,campaign_id,signal_type,demo_request,pricing_page_view,sequence_reply_positive,content_download,webinar_attended,icp_industry,core_size_band,senior_title,active_signal
+C01,maya@exampleco.invalid,ExampleCo Demo,exampleco.invalid,mql,lead,70,100,mid-market,EMEA,emea_mm_pool,2026-12-17,outbound_sequence,tier1_hiring_sdr_dec,cmp_dummy_001,hiring_sdr,1,1,0,1,0,1,1,1,1
+C02,jonas@samplepay.invalid,SamplePay Demo,samplepay.invalid,sql,mql,65,90,mid-market,AMER,amer_mm_pool,2026-12-17,outbound_sequence,tier1_funding_dec,cmp_dummy_002,funding,0,1,1,0,1,1,1,1,0
+C03,priya@bigcorp.invalid,BigCorp Demo,bigcorp.invalid,lead,subscriber,10,40,enterprise,AMER,amer_ent_pool,2026-12-18,content_download,,,,0,0,0,1,0,1,0,0,0
+C04,tom@tinyco.invalid,TinyCo Demo,tinyco.invalid,mql,lead,20,30,smb,EMEA,smb_pooled_queue,2026-12-18,outbound_sequence,tier3_expansion_dec,cmp_dummy_003,expansion,0,1,0,0,0,0,0,1,1
+C05,ana@retailco.invalid,RetailCo Demo,retailco.invalid,customer,lead,90,100,mid-market,EMEA,emea_mm_pool,2026-12-17,demo_request,,,,1,1,1,0,0,1,1,1,1
+C06,leo@existingco.invalid,ExistingCo Demo,existingco.invalid,mql,lead,60,80,mid-market,EMEA,,2026-12-17,outbound_sequence,tier1_hiring_sdr_dec,cmp_dummy_001,hiring_sdr,1,1,0,0,0,1,1,0,1
+C07,sara@optoutco.invalid,OptOutCo Demo,optoutco.invalid,lead,subscriber,30,80,mid-market,AMER,amer_mm_pool,,webinar,,,,0,0,0,0,1,1,1,0,1
+C08,ben@riskyco.invalid,RiskyCo Demo,riskyco.invalid,mql,lead,50,70,enterprise,EMEA,wrong_pool,2026-12-17,outbound_sequence,,,hiring_sdr,0,1,1,0,0,1,0,1,1
+C09,kim@guessco.invalid,GuessCo Demo,guessco.invalid,partner,lead,60,80,smb,AMER,smb_pooled_queue,2026-12-18,partner_referral,,,,1,1,0,0,0,1,1,0,1
+C10,omar@noemail.invalid,NoEmail Demo,noemail.invalid,lead,subscriber,,80,mid-market,AMER,amer_mm_pool,2026-12-18,content_download,,,,0,0,0,1,0,1,1,0,1
+C11,nina@oldsignal.invalid,OldSignal Demo,oldsignal.invalid,opportunity,sql,90,90,enterprise,AMER,amer_ent_pool,2026-12-16,outbound_sequence,tier1_leadership_dec,cmp_dummy_004,leadership_change,1,1,1,0,0,1,1,1,0
+C12,ruth@midpay.invalid,MidPay Demo,midpay.invalid,lead,mql,45,90,mid-market,AMER,amer_mm_pool,2026-12-18,outbound_sequence,tier1_leadership_dec,cmp_dummy_004,leadership_change,0,1,0,1,1,1,1,1,0

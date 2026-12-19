@@ -1,0 +1,50 @@
+$ python3 validate.py
+HubSpot field map validation, dummy export only. Spec check, not a live portal.
+
+Rows checked: 12  Passed: 4  Failed: 8
+
+C01 ExampleCo Demo: PASS
+C02 SamplePay Demo: PASS
+C03 BigCorp Demo: PASS
+C04 TinyCo Demo: FAIL
+  - MQL below threshold: lead 20 needs 50, account 30 needs 60
+C05 RetailCo Demo: FAIL
+  - bad lifecycle transition: lead to customer
+C06 ExistingCo Demo: FAIL
+  - unowned lead at stage mql: no owner, no SLA clock
+C07 OptOutCo Demo: FAIL
+  - lead score mismatch: stored 30, spec recomputes 15
+  - routed lead missing sla_due
+C08 RiskyCo Demo: FAIL
+  - wrong owner pool: wrong_pool, routing spec says emea_ent_pool
+  - sequence attribution missing: sequence_name
+  - sequence attribution missing: campaign_id
+C09 GuessCo Demo: FAIL
+  - unknown lifecycle stage: partner
+C10 NoEmail Demo: FAIL
+  - missing required field: lead_score
+C11 OldSignal Demo: PASS
+C12 MidPay Demo: FAIL
+  - bad lifecycle transition: mql to lead
+exit code: 1
+
+$ python3 -m unittest discover -v
+test_account_score_mismatch_fails (test_validate.ValidateTests.test_account_score_mismatch_fails) ... ok
+test_backward_transition_fails (test_validate.ValidateTests.test_backward_transition_fails) ... ok
+test_clean_row_passes (test_validate.ValidateTests.test_clean_row_passes) ... ok
+test_dummy_export_pass_fail_split (test_validate.ValidateTests.test_dummy_export_pass_fail_split) ... ok
+test_lead_score_mismatch_fails (test_validate.ValidateTests.test_lead_score_mismatch_fails) ... ok
+test_missing_required_field_fails (test_validate.ValidateTests.test_missing_required_field_fails) ... ok
+test_mql_below_threshold_fails (test_validate.ValidateTests.test_mql_below_threshold_fails) ... ok
+test_non_sequence_source_skips_attribution (test_validate.ValidateTests.test_non_sequence_source_skips_attribution) ... ok
+test_routed_lead_without_sla_fails (test_validate.ValidateTests.test_routed_lead_without_sla_fails) ... ok
+test_sequence_attribution_missing_fails (test_validate.ValidateTests.test_sequence_attribution_missing_fails) ... ok
+test_stage_jump_fails (test_validate.ValidateTests.test_stage_jump_fails) ... ok
+test_unknown_lifecycle_stage_fails (test_validate.ValidateTests.test_unknown_lifecycle_stage_fails) ... ok
+test_unowned_mql_fails (test_validate.ValidateTests.test_unowned_mql_fails) ... ok
+test_wrong_owner_pool_fails (test_validate.ValidateTests.test_wrong_owner_pool_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
