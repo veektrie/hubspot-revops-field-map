@@ -1,0 +1,25 @@
+owner_key,hs_owner_id,sf_owner_id,display_name,team,region,active,capacity_accounts
+owner_01,hsown_1001,005synth001,Synthetic Owner 01,sales,EMEA,1,90
+owner_02,hsown_1002,005synth002,Synthetic Owner 02,sales,AMER,1,40
+owner_03,hsown_1003,005synth003,Synthetic Owner 03,revops,APAC,1,70
+owner_04,hsown_1004,005synth004,Synthetic Owner 04,sales,LATAM,1,55
+owner_05,hsown_1005,005synth005,Synthetic Owner 05,sales,EMEA,1,70
+owner_06,hsown_1006,005synth006,Synthetic Owner 06,revops,AMER,1,55
+owner_07,hsown_1007,005synth007,Synthetic Owner 07,sales,APAC,1,40
+owner_08,hsown_1008,005synth008,Synthetic Owner 08,sales,LATAM,1,70
+owner_09,hsown_1009,005synth009,Synthetic Owner 09,revops,EMEA,1,70
+owner_10,hsown_1010,005synth010,Synthetic Owner 10,sales,AMER,1,40
+owner_11,hsown_1011,005synth011,Synthetic Owner 11,sales,APAC,1,90
+owner_12,hsown_1012,005synth012,Synthetic Owner 12,revops,LATAM,1,90
+owner_13,hsown_1013,005synth013,Synthetic Owner 13,sales,EMEA,1,90
+owner_14,hsown_1014,005synth014,Synthetic Owner 14,sales,AMER,1,40
+owner_15,hsown_1015,005synth015,Synthetic Owner 15,revops,APAC,1,55
+owner_16,hsown_1016,005synth016,Synthetic Owner 16,sales,LATAM,1,55
+owner_17,hsown_1017,005synth017,Synthetic Owner 17,sales,EMEA,1,55
+owner_18,hsown_1018,005synth018,Synthetic Owner 18,revops,AMER,1,70
+owner_19,hsown_1019,005synth019,Synthetic Owner 19,sales,APAC,1,90
+owner_20,hsown_1020,005synth020,Synthetic Owner 20,sales,LATAM,1,70
+owner_21,hsown_1021,005synth021,Synthetic Owner 21,revops,EMEA,0,90
+owner_22,hsown_1022,005synth022,Synthetic Owner 22,sales,AMER,0,55
+owner_23,hsown_1023,005synth023,Synthetic Owner 23,sales,APAC,0,90
+owner_24,hsown_1024,005synth024,Synthetic Owner 24,revops,LATAM,0,40

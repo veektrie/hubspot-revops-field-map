@@ -21,7 +21,7 @@ def row(**overrides):
         "recycle_reason": "", "disqualified_reason": "",
         "mql_date": "2026-12-10", "sql_date": "", "opp_created_date": "",
         "owner": "emea_mm_pool", "sla_due": "2026-12-11",
-        "first_touch_date": "", "lead_score": "70", "account_score": "100",
+        "first_touch_date": "2026-12-10", "lead_score": "70", "account_score": "100",
         "signal_type": "hiring_sdr", "signal_date": "2026-12-01",
         "original_source": "outbound_sequence",
         "sequence_name": "tier1_hiring_sdr_dec",
@@ -39,6 +39,14 @@ def row(**overrides):
         "competitor_domain": "0", "student_email": "0",
         "icp_industry": "1", "core_size_band": "1", "senior_title": "1",
         "active_signal": "1",
+        "sf_contact_id": "", "sf_object_type": "",
+        "converted_date": "", "hs_company_id": "hsco_exampleco",
+        "parent_sf_account_id": "", "account_tier": "tier_2",
+        "territory": "emea_mid-market", "buying_role": "",
+        "last_activity_date": "2026-12-18", "next_step": "",
+        "next_step_date": "", "opp_owner": "", "currency": "",
+        "forecast_category": "", "probability": "",
+        "weighted_amount": "", "contact_role": "",
     }
     base.update(overrides)
     return base
@@ -68,8 +76,8 @@ class ValidateTests(unittest.TestCase):
         self.assertEqual(validate_row(row()), [])
 
     def test_missing_required_field_fails(self):
-        self.assertIn("missing required field: lead_score",
-                      validate_row(row(lead_score="")))
+        reasons = validate_row(row(lead_score=""))
+        self.assertTrue(any("missing lead_score" in r for r in reasons))
 
     def test_stage_gated_field_required_from_mql(self):
         reasons = validate_row(row(mql_date=""))
@@ -174,7 +182,8 @@ class ValidateTests(unittest.TestCase):
             lifecycle_stage="sql", previous_lifecycle_stage="mql",
             lead_status_sf="qualified", sf_lead_id="00Qdummy",
             sf_account_id="001dummy", sql_date="2026-12-15",
-            owner="named_owner_emea"))
+            owner="named_owner_emea", sf_object_type="Lead",
+            buying_role="champion"))
         self.assertEqual(reasons, [])
 
     def test_routed_lead_without_sla_fails(self):

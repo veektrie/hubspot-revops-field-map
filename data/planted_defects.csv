@@ -1,0 +1,710 @@
+defect_id,dataset,record_id,category,field,expected_status,expected_winner,severity,detail
+D0001,paired_people,HS-1014,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0002,paired_people,HS-1014,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0003,paired_people,HS-1143,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0004,paired_people,HS-1143,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0005,paired_people,HS-1141,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0006,paired_people,HS-1141,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0007,paired_people,HS-0152,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0008,paired_people,HS-0152,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0009,paired_people,HS-0730,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0010,paired_people,HS-0730,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0011,paired_people,HS-1209,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0012,paired_people,HS-1209,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0013,paired_people,HS-0240,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0014,paired_people,HS-0240,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0015,paired_people,HS-0657,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0016,paired_people,HS-0657,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0017,paired_people,HS-1355,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0018,paired_people,HS-1355,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0019,paired_people,HS-0473,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0020,paired_people,HS-0473,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0021,paired_people,HS-0027,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0022,paired_people,HS-0027,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0023,paired_people,HS-1180,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0024,paired_people,HS-1180,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0025,paired_people,HS-1452,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0026,paired_people,HS-1452,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0027,paired_people,HS-0258,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0028,paired_people,HS-0258,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0029,paired_people,HS-1222,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0030,paired_people,HS-1222,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0031,paired_people,HS-0672,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0032,paired_people,HS-0672,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0033,paired_people,HS-0731,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0034,paired_people,HS-0731,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0035,paired_people,HS-0986,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0036,paired_people,HS-0986,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0037,paired_people,HS-0937,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0038,paired_people,HS-0937,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0039,paired_people,HS-0734,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0040,paired_people,HS-0734,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0041,paired_people,HS-0136,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0042,paired_people,HS-0136,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0043,paired_people,HS-0604,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0044,paired_people,HS-0604,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0045,paired_people,HS-0566,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0046,paired_people,HS-0566,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0047,paired_people,HS-1456,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0048,paired_people,HS-1456,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0049,paired_people,HS-0468,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0050,paired_people,HS-0468,opt_out_still_enrolled,sequence_status,review,none,P1,opted out contact still actively enrolled in a sequence
+D0051,paired_people,HS-0264,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0052,paired_people,HS-0120,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0053,paired_people,HS-0695,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0054,paired_people,HS-0075,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0055,paired_people,HS-0080,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0056,paired_people,HS-1236,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0057,paired_people,HS-1500,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0058,paired_people,HS-0588,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0059,paired_people,HS-0523,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0060,paired_people,HS-1582,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0061,paired_people,HS-0999,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0062,paired_people,HS-1530,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0063,paired_people,HS-0521,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0064,paired_people,HS-0929,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0065,paired_people,HS-1256,opt_out_mismatch,consent_status,auto,opted_out,P1,"planted conflict, one per record"
+D0066,paired_people,HS-1343,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0067,paired_people,HS-0616,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0068,paired_people,HS-0023,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0069,paired_people,HS-1174,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0070,paired_people,HS-1551,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0071,paired_people,HS-0393,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0072,paired_people,HS-1225,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0073,paired_people,HS-0272,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0074,paired_people,HS-0856,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0075,paired_people,HS-1006,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0076,paired_people,HS-1349,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0077,paired_people,HS-0351,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0078,paired_people,HS-1137,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0079,paired_people,HS-0970,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0080,paired_people,HS-0197,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0081,paired_people,HS-0761,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0082,paired_people,HS-1231,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0083,paired_people,HS-1369,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0084,paired_people,HS-1095,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0085,paired_people,HS-0759,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0086,paired_people,HS-0807,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0087,paired_people,HS-0026,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0088,paired_people,HS-1352,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0089,paired_people,HS-0502,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0090,paired_people,HS-1264,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0091,paired_people,HS-0547,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0092,paired_people,HS-0334,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0093,paired_people,HS-1228,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0094,paired_people,HS-0224,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0095,paired_people,HS-0643,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0096,paired_people,HS-0177,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0097,paired_people,HS-1107,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0098,paired_people,HS-1284,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0099,paired_people,HS-1056,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0100,paired_people,HS-1036,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0101,paired_people,HS-0040,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0102,paired_people,HS-1223,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0103,paired_people,HS-0822,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0104,paired_people,HS-0285,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0105,paired_people,HS-1171,sf_lifecycle_ahead,lifecycle_stage,auto,sql,P3,"planted conflict, one per record"
+D0106,paired_people,HS-0423,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0107,paired_people,HS-1295,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0108,paired_people,HS-1142,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0109,paired_people,HS-0158,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0110,paired_people,HS-0231,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0111,paired_people,HS-1040,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0112,paired_people,HS-1366,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0113,paired_people,HS-1075,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0114,paired_people,HS-0279,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0115,paired_people,HS-1586,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0116,paired_people,HS-0714,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0117,paired_people,HS-0815,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0118,paired_people,HS-1176,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0119,paired_people,HS-0862,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0120,paired_people,HS-0952,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0121,paired_people,HS-0432,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0122,paired_people,HS-0181,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0123,paired_people,HS-0373,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0124,paired_people,HS-0571,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0125,paired_people,HS-0836,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0126,paired_people,HS-0061,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0127,paired_people,HS-1388,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0128,paired_people,HS-0762,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0129,paired_people,HS-0371,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0130,paired_people,HS-0129,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0131,paired_people,HS-0777,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0132,paired_people,HS-1559,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0133,paired_people,HS-1119,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0134,paired_people,HS-0891,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0135,paired_people,HS-1280,documented_recycle,lifecycle_stage,auto,lead,P2,"planted conflict, one per record"
+D0136,paired_people,HS-0165,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0137,paired_people,HS-1240,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0138,paired_people,HS-0921,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0139,paired_people,HS-1067,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0140,paired_people,HS-0693,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0141,paired_people,HS-0180,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0142,paired_people,HS-1606,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0143,paired_people,HS-0228,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0144,paired_people,HS-1212,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0145,paired_people,HS-0911,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0146,paired_people,HS-0650,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0147,paired_people,HS-1091,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0148,paired_people,HS-1459,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0149,paired_people,HS-0609,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0150,paired_people,HS-0895,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0151,paired_people,HS-1359,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0152,paired_people,HS-1362,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0153,paired_people,HS-1246,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0154,paired_people,HS-0404,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0155,paired_people,HS-0881,undocumented_demotion,lifecycle_stage,review,none,P2,"planted conflict, one per record"
+D0156,paired_people,HS-1099,owner_differs_after_sql,owner,auto,owner_01,P2,"planted conflict, one per record"
+D0157,paired_people,HS-0474,owner_differs_after_sql,owner,auto,owner_02,P2,"planted conflict, one per record"
+D0158,paired_people,HS-0642,owner_differs_after_sql,owner,auto,owner_03,P2,"planted conflict, one per record"
+D0159,paired_people,HS-0743,owner_differs_after_sql,owner,auto,owner_04,P2,"planted conflict, one per record"
+D0160,paired_people,HS-1373,owner_differs_after_sql,owner,auto,owner_05,P2,"planted conflict, one per record"
+D0161,paired_people,HS-0733,owner_differs_after_sql,owner,auto,owner_06,P2,"planted conflict, one per record"
+D0162,paired_people,HS-1276,owner_differs_after_sql,owner,auto,owner_07,P2,"planted conflict, one per record"
+D0163,paired_people,HS-1202,owner_differs_after_sql,owner,auto,owner_08,P2,"planted conflict, one per record"
+D0164,paired_people,HS-0613,owner_differs_after_sql,owner,auto,owner_09,P2,"planted conflict, one per record"
+D0165,paired_people,HS-0172,owner_differs_after_sql,owner,auto,owner_10,P2,"planted conflict, one per record"
+D0166,paired_people,HS-0665,owner_differs_after_sql,owner,auto,owner_11,P2,"planted conflict, one per record"
+D0167,paired_people,HS-0428,owner_differs_after_sql,owner,auto,owner_12,P2,"planted conflict, one per record"
+D0168,paired_people,HS-0413,owner_differs_after_sql,owner,auto,owner_13,P2,"planted conflict, one per record"
+D0169,paired_people,HS-0498,owner_differs_after_sql,owner,auto,owner_14,P2,"planted conflict, one per record"
+D0170,paired_people,HS-0255,owner_differs_after_sql,owner,auto,owner_15,P2,"planted conflict, one per record"
+D0171,paired_people,HS-1118,owner_differs_after_sql,owner,auto,owner_16,P2,"planted conflict, one per record"
+D0172,paired_people,HS-1001,owner_differs_after_sql,owner,auto,owner_17,P2,"planted conflict, one per record"
+D0173,paired_people,HS-1136,owner_differs_after_sql,owner,auto,owner_18,P2,"planted conflict, one per record"
+D0174,paired_people,HS-1485,owner_differs_after_sql,owner,auto,owner_19,P2,"planted conflict, one per record"
+D0175,paired_people,HS-0532,owner_differs_after_sql,owner,auto,owner_20,P2,"planted conflict, one per record"
+D0176,paired_people,HS-1437,owner_differs_after_sql,owner,auto,owner_01,P2,"planted conflict, one per record"
+D0177,paired_people,HS-0915,owner_differs_after_sql,owner,auto,owner_02,P2,"planted conflict, one per record"
+D0178,paired_people,HS-0780,owner_differs_after_sql,owner,auto,owner_03,P2,"planted conflict, one per record"
+D0179,paired_people,HS-0558,owner_differs_after_sql,owner,auto,owner_04,P2,"planted conflict, one per record"
+D0180,paired_people,HS-1331,owner_differs_after_sql,owner,auto,owner_05,P2,"planted conflict, one per record"
+D0181,paired_people,HS-0805,owner_differs_after_sql,owner,auto,owner_06,P2,"planted conflict, one per record"
+D0182,paired_people,HS-0475,owner_differs_after_sql,owner,auto,owner_07,P2,"planted conflict, one per record"
+D0183,paired_people,HS-0052,owner_differs_after_sql,owner,auto,owner_08,P2,"planted conflict, one per record"
+D0184,paired_people,HS-0716,owner_differs_after_sql,owner,auto,owner_09,P2,"planted conflict, one per record"
+D0185,paired_people,HS-0576,owner_differs_after_sql,owner,auto,owner_10,P2,"planted conflict, one per record"
+D0186,paired_people,HS-0266,owner_differs_after_sql,owner,auto,owner_11,P2,"planted conflict, one per record"
+D0187,paired_people,HS-1470,owner_differs_after_sql,owner,auto,owner_12,P2,"planted conflict, one per record"
+D0188,paired_people,HS-0683,owner_differs_after_sql,owner,auto,owner_13,P2,"planted conflict, one per record"
+D0189,paired_people,HS-1614,owner_differs_after_sql,owner,auto,owner_14,P2,"planted conflict, one per record"
+D0190,paired_people,HS-0185,owner_differs_after_sql,owner,auto,owner_15,P2,"planted conflict, one per record"
+D0191,paired_people,HS-1615,owner_differs_after_sql,owner,auto,owner_16,P2,"planted conflict, one per record"
+D0192,paired_people,HS-0014,owner_differs_after_sql,owner,auto,owner_17,P2,"planted conflict, one per record"
+D0193,paired_people,HS-0887,owner_differs_after_sql,owner,auto,owner_18,P2,"planted conflict, one per record"
+D0194,paired_people,HS-0433,owner_differs_after_sql,owner,auto,owner_19,P2,"planted conflict, one per record"
+D0195,paired_people,HS-0793,owner_differs_after_sql,owner,auto,owner_20,P2,"planted conflict, one per record"
+D0196,paired_people,HS-1027,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0197,paired_people,HS-0282,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0198,paired_people,HS-1495,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0199,paired_people,HS-0090,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0200,paired_people,HS-1023,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0201,paired_people,HS-0902,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0202,paired_people,HS-0234,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0203,paired_people,HS-1496,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0204,paired_people,HS-0727,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0205,paired_people,HS-0870,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0206,paired_people,HS-0486,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0207,paired_people,HS-0453,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0208,paired_people,HS-0997,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0209,paired_people,HS-0963,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0210,paired_people,HS-0001,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0211,paired_people,HS-0552,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0212,paired_people,HS-0823,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0213,paired_people,HS-1172,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0214,paired_people,HS-0786,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0215,paired_people,HS-0379,inactive_owner,owner,review,none,P2,"planted conflict, one per record"
+D0216,paired_people,HS-0207,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0217,paired_people,HS-1330,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0218,paired_people,HS-0796,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0219,paired_people,HS-0789,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0220,paired_people,HS-0032,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0221,paired_people,HS-0405,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0222,paired_people,HS-0265,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0223,paired_people,HS-0464,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0224,paired_people,HS-1010,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0225,paired_people,HS-1429,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0226,paired_people,HS-0771,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0227,paired_people,HS-1154,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0228,paired_people,HS-0508,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0229,paired_people,HS-0104,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0230,paired_people,HS-1472,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0231,paired_people,HS-1201,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0232,paired_people,HS-0304,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0233,paired_people,HS-0501,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0234,paired_people,HS-0551,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0235,paired_people,HS-1224,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0236,paired_people,HS-0260,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0237,paired_people,HS-1219,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0238,paired_people,HS-0107,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0239,paired_people,HS-0747,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0240,paired_people,HS-1323,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0241,paired_people,HS-0199,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0242,paired_people,HS-1266,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0243,paired_people,HS-1247,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0244,paired_people,HS-0621,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0245,paired_people,HS-1587,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0246,paired_people,HS-0144,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0247,paired_people,HS-0332,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0248,paired_people,HS-1083,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0249,paired_people,HS-1591,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0250,paired_people,HS-0600,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0251,paired_people,HS-0587,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0252,paired_people,HS-1506,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0253,paired_people,HS-1538,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0254,paired_people,HS-0674,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0255,paired_people,HS-1229,original_source_overwritten,original_source,auto,outbound_sequence,P2,"planted conflict, one per record"
+D0256,paired_people,HS-0898,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0257,paired_people,HS-0816,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0258,paired_people,HS-0996,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0259,paired_people,HS-0142,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0260,paired_people,HS-1554,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0261,paired_people,HS-0575,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0262,paired_people,HS-0564,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0263,paired_people,HS-0651,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0264,paired_people,HS-0252,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0265,paired_people,HS-0220,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0266,paired_people,HS-1016,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0267,paired_people,HS-1021,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0268,paired_people,HS-1268,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0269,paired_people,HS-0909,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0270,paired_people,HS-0445,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0271,paired_people,HS-1296,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0272,paired_people,HS-1270,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0273,paired_people,HS-0623,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0274,paired_people,HS-1259,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0275,paired_people,HS-0528,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0276,paired_people,HS-0345,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0277,paired_people,HS-0250,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0278,paired_people,HS-0585,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0279,paired_people,HS-0868,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0280,paired_people,HS-0192,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0281,paired_people,HS-1448,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0282,paired_people,HS-1557,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0283,paired_people,HS-0155,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0284,paired_people,HS-1476,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0285,paired_people,HS-0705,sql_date_differs,sql_date,auto,2026-11-24,P2,"planted conflict, one per record"
+D0286,paired_people,HS-0209,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0287,paired_people,HS-1397,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0288,paired_people,HS-1480,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0289,paired_people,HS-0871,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0290,paired_people,HS-0328,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0291,paired_people,HS-1317,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0292,paired_people,HS-0620,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0293,paired_people,HS-1402,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0294,paired_people,HS-0212,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0295,paired_people,HS-0013,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0296,paired_people,HS-1134,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0297,paired_people,HS-0829,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0298,paired_people,HS-1556,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0299,paired_people,HS-1313,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0300,paired_people,HS-0628,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0301,paired_people,HS-0341,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0302,paired_people,HS-0863,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0303,paired_people,HS-1030,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0304,paired_people,HS-0688,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0305,paired_people,HS-0539,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0306,paired_people,HS-1549,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0307,paired_people,HS-0035,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0308,paired_people,HS-1181,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0309,paired_people,HS-0746,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0310,paired_people,HS-1277,enrichment_differs,job_title,auto,VP Growth,P3,"vendor freshness decides, manual edits lose"
+D0311,paired_people,HS-0148,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0312,paired_people,HS-0244,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0313,paired_people,HS-0618,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0314,paired_people,HS-0121,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0315,paired_people,HS-0662,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0316,paired_people,HS-0877,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0317,paired_people,HS-0843,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0318,paired_people,HS-1392,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0319,paired_people,HS-1572,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0320,paired_people,HS-0011,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0321,paired_people,HS-1525,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0322,paired_people,HS-1341,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0323,paired_people,HS-1206,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0324,paired_people,HS-1028,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0325,paired_people,HS-0848,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0326,paired_people,HS-1183,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0327,paired_people,HS-0309,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0328,paired_people,HS-1272,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0329,paired_people,HS-1379,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0330,paired_people,HS-1595,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0331,paired_people,HS-0577,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0332,paired_people,HS-0389,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0333,paired_people,HS-1196,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0334,paired_people,HS-1356,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0335,paired_people,HS-0406,enrichment_differs,industry,auto,fintech,P3,"vendor freshness decides, manual edits lose"
+D0336,paired_people,HS-0443,email_verified_winner,email,auto,grace.fixture443@acct074.invalid,P1,"planted conflict, one per record"
+D0337,paired_people,HS-0978,email_verified_winner,email,auto,lucas.illustrative978@acct163.invalid,P1,"planted conflict, one per record"
+D0338,paired_people,HS-1365,email_verified_winner,email,auto,maya.testcase1365@acct228.invalid,P1,"planted conflict, one per record"
+D0339,paired_people,HS-1507,email_verified_winner,email,auto,ruth.mock1507@acct252.invalid,P1,"planted conflict, one per record"
+D0340,paired_people,HS-0713,email_verified_winner,email,auto,grace.placeholder713@acct119.invalid,P1,"planted conflict, one per record"
+D0341,paired_people,HS-0056,email_verified_winner,email,auto,ruth.testcase56@acct010.invalid,P1,"planted conflict, one per record"
+D0342,paired_people,HS-0903,email_verified_winner,email,auto,sam.fictional903@acct151.invalid,P1,"planted conflict, one per record"
+D0343,paired_people,HS-0673,email_verified_winner,email,auto,kofi.synthetic673@acct113.invalid,P1,"planted conflict, one per record"
+D0344,paired_people,HS-0860,email_verified_winner,email,auto,lucas.example860@acct144.invalid,P1,"planted conflict, one per record"
+D0345,paired_people,HS-0016,email_verified_winner,email,auto,omar.fixture16@acct003.invalid,P1,"planted conflict, one per record"
+D0346,paired_people,HS-1138,email_verified_winner,email,auto,ruth.placeholder1138@acct190.invalid,P1,"planted conflict, one per record"
+D0347,paired_people,HS-0097,email_verified_winner,email,auto,nina.testcase97@acct017.invalid,P1,"planted conflict, one per record"
+D0348,paired_people,HS-0726,email_verified_winner,email,auto,jordan.sample726@acct121.invalid,P1,"planted conflict, one per record"
+D0349,paired_people,HS-0905,email_verified_winner,email,auto,hugo.example905@acct151.invalid,P1,"planted conflict, one per record"
+D0350,paired_people,HS-1166,email_verified_winner,email,auto,maya.example1166@acct195.invalid,P1,"planted conflict, one per record"
+D0351,paired_people,HS-0507,email_verified_winner,email,auto,lucas.synthetic507@acct085.invalid,P1,"planted conflict, one per record"
+D0352,paired_people,HS-0710,email_verified_winner,email,auto,nina.mock710@acct119.invalid,P1,"planted conflict, one per record"
+D0353,paired_people,HS-0882,email_verified_winner,email,auto,maya.testcase882@acct147.invalid,P1,"planted conflict, one per record"
+D0354,paired_people,HS-1378,email_verified_winner,email,auto,grace.testcase1378@acct230.invalid,P1,"planted conflict, one per record"
+D0355,paired_people,HS-0127,email_verified_winner,email,auto,jordan.fictional127@acct022.invalid,P1,"planted conflict, one per record"
+D0356,paired_people,HS-0754,email_verified_winner,email,auto,elena.illustrative754@acct126.invalid,P1,"planted conflict, one per record"
+D0357,paired_people,HS-0436,email_verified_winner,email,auto,aisha.synthetic436@acct073.invalid,P1,"planted conflict, one per record"
+D0358,paired_people,HS-0024,email_verified_winner,email,auto,sam.synthetic24@acct004.invalid,P1,"planted conflict, one per record"
+D0359,paired_people,HS-0907,email_verified_winner,email,auto,ben.testcase907@acct152.invalid,P1,"planted conflict, one per record"
+D0360,paired_people,HS-0763,email_verified_winner,email,auto,lena.placeholder763@acct128.invalid,P1,"planted conflict, one per record"
+D0361,paired_people,HS-0113,email_verified_winner,email,auto,elena.synthetic113@acct019.invalid,P1,"planted conflict, one per record"
+D0362,paired_people,HS-0934,email_verified_winner,email,auto,ruth.example934@acct156.invalid,P1,"planted conflict, one per record"
+D0363,paired_people,HS-0739,email_verified_winner,email,auto,ivy.demo739@acct124.invalid,P1,"planted conflict, one per record"
+D0364,paired_people,HS-0446,email_verified_winner,email,auto,ben.illustrative446@acct075.invalid,P1,"planted conflict, one per record"
+D0365,paired_people,HS-0440,email_verified_winner,email,auto,omar.synthetic440@acct074.invalid,P1,"planted conflict, one per record"
+D0366,paired_people,HS-0596,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0367,paired_people,HS-0238,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0368,paired_people,HS-1521,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0369,paired_people,HS-1261,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0370,paired_people,HS-0933,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0371,paired_people,HS-1515,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0372,paired_people,HS-1527,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0373,paired_people,HS-0267,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0374,paired_people,HS-0195,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0375,paired_people,HS-1071,email_no_clear_winner,email,review,none,P1,"planted conflict, one per record"
+D0376,paired_people,HS-0806,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0377,paired_people,HS-1537,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0378,paired_people,HS-0948,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0379,paired_people,HS-1324,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0380,paired_people,HS-0467,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0381,paired_people,HS-0079,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0382,paired_people,HS-0801,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0383,paired_people,HS-0744,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0384,paired_people,HS-0773,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0385,paired_people,HS-0112,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0386,paired_people,HS-0553,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0387,paired_people,HS-0210,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0388,paired_people,HS-0311,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0389,paired_people,HS-1253,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0390,paired_people,HS-0319,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0391,paired_people,HS-0878,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0392,paired_people,HS-1570,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0393,paired_people,HS-0654,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0394,paired_people,HS-0143,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0395,paired_people,HS-1052,wrong_account_link,sf_account_id,review,none,P1,"planted conflict, one per record"
+D0396,paired_people,HS-0883,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0397,paired_people,HS-1121,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0398,paired_people,HS-0033,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0399,paired_people,HS-0625,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0400,paired_people,HS-0981,segment_region_drift,segment,auto,enterprise,P3,"derived field recomputed from source, stored copy ignored"
+D0401,paired_people,HS-0767,segment_region_drift,segment,auto,enterprise,P3,"derived field recomputed from source, stored copy ignored"
+D0402,paired_people,HS-0312,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0403,paired_people,HS-1186,segment_region_drift,segment,auto,smb,P3,"derived field recomputed from source, stored copy ignored"
+D0404,paired_people,HS-0612,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0405,paired_people,HS-1486,segment_region_drift,segment,auto,smb,P3,"derived field recomputed from source, stored copy ignored"
+D0406,paired_people,HS-0917,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0407,paired_people,HS-1101,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0408,paired_people,HS-1433,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0409,paired_people,HS-0134,segment_region_drift,segment,auto,smb,P3,"derived field recomputed from source, stored copy ignored"
+D0410,paired_people,HS-1303,segment_region_drift,segment,auto,mid-market,P3,"derived field recomputed from source, stored copy ignored"
+D0411,paired_people,HS-0973,segment_region_drift,region,auto,EMEA,P3,"derived field recomputed from source, stored copy ignored"
+D0412,paired_people,HS-1087,segment_region_drift,region,auto,EMEA,P3,"derived field recomputed from source, stored copy ignored"
+D0413,paired_people,HS-1600,segment_region_drift,region,auto,LATAM,P3,"derived field recomputed from source, stored copy ignored"
+D0414,paired_people,HS-0972,segment_region_drift,region,auto,AMER,P3,"derived field recomputed from source, stored copy ignored"
+D0415,paired_people,HS-1568,segment_region_drift,region,auto,EMEA,P3,"derived field recomputed from source, stored copy ignored"
+D0416,paired_people,HS-1249,segment_region_drift,region,auto,EMEA,P3,"derived field recomputed from source, stored copy ignored"
+D0417,paired_people,HS-0910,segment_region_drift,region,auto,AMER,P3,"derived field recomputed from source, stored copy ignored"
+D0418,paired_people,HS-0565,segment_region_drift,region,auto,AMER,P3,"derived field recomputed from source, stored copy ignored"
+D0419,paired_people,HS-0213,segment_region_drift,region,auto,EMEA,P3,"derived field recomputed from source, stored copy ignored"
+D0420,paired_people,HS-1546,segment_region_drift,region,auto,EMEA,P3,"derived field recomputed from source, stored copy ignored"
+D0421,paired_people,HS-0335,segment_region_drift,region,auto,LATAM,P3,"derived field recomputed from source, stored copy ignored"
+D0422,paired_people,HS-0512,segment_region_drift,region,auto,AMER,P3,"derived field recomputed from source, stored copy ignored"
+D0423,paired_people,HS-0586,segment_region_drift,region,auto,EMEA,P3,"derived field recomputed from source, stored copy ignored"
+D0424,paired_people,HS-0720,segment_region_drift,region,auto,EMEA,P3,"derived field recomputed from source, stored copy ignored"
+D0425,paired_people,HS-0593,segment_region_drift,region,auto,AMER,P3,"derived field recomputed from source, stored copy ignored"
+D0426,paired_people,HS-0360,blank_one_side,job_title,auto,Growth Lead,P3,"planted conflict, one per record"
+D0427,paired_people,HS-1238,blank_one_side,job_title,auto,VP Sales,P3,"planted conflict, one per record"
+D0428,paired_people,HS-1596,blank_one_side,job_title,auto,VP Sales,P3,"planted conflict, one per record"
+D0429,paired_people,HS-0087,blank_one_side,job_title,auto,Growth Lead,P3,"planted conflict, one per record"
+D0430,paired_people,HS-0411,blank_one_side,job_title,auto,Growth Lead,P3,"planted conflict, one per record"
+D0431,paired_people,HS-0706,blank_one_side,job_title,auto,CMO,P3,"planted conflict, one per record"
+D0432,paired_people,HS-1226,blank_one_side,job_title,auto,CMO,P3,"planted conflict, one per record"
+D0433,paired_people,HS-0920,blank_one_side,job_title,auto,VP Growth,P3,"planted conflict, one per record"
+D0434,paired_people,HS-0516,blank_one_side,job_title,auto,Founder,P3,"planted conflict, one per record"
+D0435,paired_people,HS-0644,blank_one_side,job_title,auto,VP Growth,P3,"planted conflict, one per record"
+D0436,paired_people,HS-0979,blank_one_side,job_title,auto,Marketing Director,P3,"planted conflict, one per record"
+D0437,paired_people,HS-1460,blank_one_side,job_title,auto,Growth Lead,P3,"planted conflict, one per record"
+D0438,paired_people,HS-0296,blank_one_side,job_title,auto,CMO,P3,"planted conflict, one per record"
+D0439,paired_people,HS-1234,blank_one_side,job_title,auto,Marketing Director,P3,"planted conflict, one per record"
+D0440,paired_people,HS-0259,blank_one_side,job_title,auto,CMO,P3,"planted conflict, one per record"
+D0441,paired_people,HS-0865,blank_one_side,job_title,auto,Growth Lead,P3,"planted conflict, one per record"
+D0442,paired_people,HS-1007,blank_one_side,job_title,auto,Marketing Director,P3,"planted conflict, one per record"
+D0443,paired_people,HS-1319,blank_one_side,job_title,auto,VP Sales,P3,"planted conflict, one per record"
+D0444,paired_people,HS-0913,blank_one_side,job_title,auto,RevOps Manager,P3,"planted conflict, one per record"
+D0445,paired_people,HS-0375,blank_one_side,job_title,auto,VP Sales,P3,"planted conflict, one per record"
+D0446,salesforce_people,00Qsynthonly01,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0447,salesforce_people,00Qsynthonly02,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0448,salesforce_people,00Qsynthonly03,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0449,salesforce_people,00Qsynthonly04,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0450,salesforce_people,00Qsynthonly05,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0451,salesforce_people,00Qsynthonly06,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0452,salesforce_people,00Qsynthonly07,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0453,salesforce_people,00Qsynthonly08,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0454,salesforce_people,00Qsynthonly09,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0455,salesforce_people,00Qsynthonly10,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0456,salesforce_people,00Qsynthonly11,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0457,salesforce_people,00Qsynthonly12,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0458,salesforce_people,00Qsynthonly13,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0459,salesforce_people,00Qsynthonly14,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0460,salesforce_people,00Qsynthonly15,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0461,salesforce_people,00Qsynthonly16,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0462,salesforce_people,00Qsynthonly17,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0463,salesforce_people,00Qsynthonly18,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0464,salesforce_people,00Qsynthonly19,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0465,salesforce_people,00Qsynthonly20,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0466,salesforce_people,00Qsynthonly21,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0467,salesforce_people,00Qsynthonly22,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0468,salesforce_people,00Qsynthonly23,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0469,salesforce_people,00Qsynthonly24,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0470,salesforce_people,00Qsynthonly25,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0471,salesforce_people,00Qsynthonly26,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0472,salesforce_people,00Qsynthonly27,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0473,salesforce_people,00Qsynthonly28,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0474,salesforce_people,00Qsynthonly29,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0475,salesforce_people,00Qsynthonly30,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0476,salesforce_people,00Qsynthonly31,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0477,salesforce_people,00Qsynthonly32,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0478,salesforce_people,00Qsynthonly33,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0479,salesforce_people,00Qsynthonly34,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0480,salesforce_people,00Qsynthonly35,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0481,salesforce_people,00Qsynthonly36,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0482,salesforce_people,00Qsynthonly37,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0483,salesforce_people,00Qsynthonly38,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0484,salesforce_people,00Qsynthonly39,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0485,salesforce_people,00Qsynthonly40,sf_only_no_hubspot_capture,contact_id,review,none,P2,Salesforce record with no HubSpot crosswalk
+D0486,hubspot_contacts,HS-DUP01,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0487,hubspot_contacts,HS-DUP02,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0488,hubspot_contacts,HS-DUP03,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0489,hubspot_contacts,HS-DUP04,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0490,hubspot_contacts,HS-DUP05,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0491,hubspot_contacts,HS-DUP06,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0492,hubspot_contacts,HS-DUP07,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0493,hubspot_contacts,HS-DUP08,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0494,hubspot_contacts,HS-DUP09,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0495,hubspot_contacts,HS-DUP10,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0496,hubspot_contacts,HS-DUP11,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0497,hubspot_contacts,HS-DUP12,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0498,hubspot_contacts,HS-DUP13,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0499,hubspot_contacts,HS-DUP14,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0500,hubspot_contacts,HS-DUP15,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0501,hubspot_contacts,HS-DUP16,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0502,hubspot_contacts,HS-DUP17,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0503,hubspot_contacts,HS-DUP18,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0504,hubspot_contacts,HS-DUP19,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0505,hubspot_contacts,HS-DUP20,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0506,hubspot_contacts,HS-DUP21,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0507,hubspot_contacts,HS-DUP22,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0508,hubspot_contacts,HS-DUP23,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0509,hubspot_contacts,HS-DUP24,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0510,hubspot_contacts,HS-DUP25,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0511,hubspot_contacts,HS-DUP26,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0512,hubspot_contacts,HS-DUP27,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0513,hubspot_contacts,HS-DUP28,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0514,hubspot_contacts,HS-DUP29,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0515,hubspot_contacts,HS-DUP30,duplicate_email,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0516,hubspot_contacts,HS-DUP31,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0517,hubspot_contacts,HS-DUP32,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0518,hubspot_contacts,HS-DUP33,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0519,hubspot_contacts,HS-DUP34,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0520,hubspot_contacts,HS-DUP35,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0521,hubspot_contacts,HS-DUP36,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0522,hubspot_contacts,HS-DUP37,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0523,hubspot_contacts,HS-DUP38,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0524,hubspot_contacts,HS-DUP39,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0525,hubspot_contacts,HS-DUP40,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0526,hubspot_contacts,HS-DUP41,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0527,hubspot_contacts,HS-DUP42,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0528,hubspot_contacts,HS-DUP43,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0529,hubspot_contacts,HS-DUP44,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0530,hubspot_contacts,HS-DUP45,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0531,hubspot_contacts,HS-DUP46,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0532,hubspot_contacts,HS-DUP47,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0533,hubspot_contacts,HS-DUP48,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0534,hubspot_contacts,HS-DUP49,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0535,hubspot_contacts,HS-DUP50,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0536,hubspot_contacts,HS-DUP51,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0537,hubspot_contacts,HS-DUP52,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0538,hubspot_contacts,HS-DUP53,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0539,hubspot_contacts,HS-DUP54,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0540,hubspot_contacts,HS-DUP55,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0541,hubspot_contacts,HS-DUP56,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0542,hubspot_contacts,HS-DUP57,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0543,hubspot_contacts,HS-DUP58,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0544,hubspot_contacts,HS-DUP59,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0545,hubspot_contacts,HS-DUP60,duplicate_person,email,review,none,P1,duplicate splits engagement history and inflates MQL counts
+D0546,salesforce_accounts,001synthdup01,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0547,salesforce_accounts,001synthdup02,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0548,salesforce_accounts,001synthdup03,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0549,salesforce_accounts,001synthdup04,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0550,salesforce_accounts,001synthdup05,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0551,salesforce_accounts,001synthdup06,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0552,salesforce_accounts,001synthdup07,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0553,salesforce_accounts,001synthdup08,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0554,salesforce_accounts,001synthdup09,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0555,salesforce_accounts,001synthdup10,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0556,salesforce_accounts,001synthdup11,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0557,salesforce_accounts,001synthdup12,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0558,salesforce_accounts,001synthdup13,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0559,salesforce_accounts,001synthdup14,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0560,salesforce_accounts,001synthdup15,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0561,salesforce_accounts,001synthdup16,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0562,salesforce_accounts,001synthdup17,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0563,salesforce_accounts,001synthdup18,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0564,salesforce_accounts,001synthdup19,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0565,salesforce_accounts,001synthdup20,duplicate_account_domain,domain,review,none,P2,second Salesforce account on a domain that already has one
+D0566,salesforce_opportunities,SF-OPP-001,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0567,salesforce_opportunities,SF-OPP-002,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0568,salesforce_opportunities,SF-OPP-003,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0569,salesforce_opportunities,SF-OPP-004,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0570,salesforce_opportunities,SF-OPP-005,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0571,salesforce_opportunities,SF-OPP-006,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0572,salesforce_opportunities,SF-OPP-007,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0573,salesforce_opportunities,SF-OPP-008,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0574,salesforce_opportunities,SF-OPP-009,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0575,salesforce_opportunities,SF-OPP-010,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0576,salesforce_opportunities,SF-OPP-011,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0577,salesforce_opportunities,SF-OPP-012,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0578,salesforce_opportunities,SF-OPP-013,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0579,salesforce_opportunities,SF-OPP-014,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0580,salesforce_opportunities,SF-OPP-015,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0581,salesforce_opportunities,SF-OPP-016,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0582,salesforce_opportunities,SF-OPP-017,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0583,salesforce_opportunities,SF-OPP-018,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0584,salesforce_opportunities,SF-OPP-019,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0585,salesforce_opportunities,SF-OPP-020,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0586,salesforce_opportunities,SF-OPP-021,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0587,salesforce_opportunities,SF-OPP-021,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0588,salesforce_opportunities,SF-OPP-022,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0589,salesforce_opportunities,SF-OPP-022,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0590,salesforce_opportunities,SF-OPP-023,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0591,salesforce_opportunities,SF-OPP-023,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0592,salesforce_opportunities,SF-OPP-024,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0593,salesforce_opportunities,SF-OPP-024,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0594,salesforce_opportunities,SF-OPP-025,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0595,salesforce_opportunities,SF-OPP-025,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0596,salesforce_opportunities,SF-OPP-026,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0597,salesforce_opportunities,SF-OPP-026,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0598,salesforce_opportunities,SF-OPP-027,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0599,salesforce_opportunities,SF-OPP-027,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0600,salesforce_opportunities,SF-OPP-028,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0601,salesforce_opportunities,SF-OPP-028,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0602,salesforce_opportunities,SF-OPP-029,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0603,salesforce_opportunities,SF-OPP-029,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0604,salesforce_opportunities,SF-OPP-030,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0605,salesforce_opportunities,SF-OPP-030,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0606,salesforce_opportunities,SF-OPP-031,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0607,salesforce_opportunities,SF-OPP-031,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0608,salesforce_opportunities,SF-OPP-031,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0609,salesforce_opportunities,SF-OPP-032,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0610,salesforce_opportunities,SF-OPP-032,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0611,salesforce_opportunities,SF-OPP-032,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0612,salesforce_opportunities,SF-OPP-033,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0613,salesforce_opportunities,SF-OPP-033,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0614,salesforce_opportunities,SF-OPP-033,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0615,salesforce_opportunities,SF-OPP-034,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0616,salesforce_opportunities,SF-OPP-034,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0617,salesforce_opportunities,SF-OPP-034,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0618,salesforce_opportunities,SF-OPP-035,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0619,salesforce_opportunities,SF-OPP-035,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0620,salesforce_opportunities,SF-OPP-035,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0621,salesforce_opportunities,SF-OPP-036,amount_mismatch,opp_amount,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0622,salesforce_opportunities,SF-OPP-036,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0623,salesforce_opportunities,SF-OPP-036,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0624,salesforce_opportunities,SF-OPP-037,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0625,salesforce_opportunities,SF-OPP-037,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0626,salesforce_opportunities,SF-OPP-038,stage_mismatch,deal_stage_hs,auto,salesforce,P2,"planted opportunity defect, clustered on purpose"
+D0627,salesforce_opportunities,SF-OPP-038,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0628,salesforce_opportunities,SF-OPP-039,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0629,salesforce_opportunities,SF-OPP-040,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0630,salesforce_opportunities,SF-OPP-041,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0631,salesforce_opportunities,SF-OPP-041,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0632,salesforce_opportunities,SF-OPP-042,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0633,salesforce_opportunities,SF-OPP-042,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0634,salesforce_opportunities,SF-OPP-043,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0635,salesforce_opportunities,SF-OPP-043,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0636,salesforce_opportunities,SF-OPP-044,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0637,salesforce_opportunities,SF-OPP-044,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0638,salesforce_opportunities,SF-OPP-045,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0639,salesforce_opportunities,SF-OPP-045,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0640,salesforce_opportunities,SF-OPP-046,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0641,salesforce_opportunities,SF-OPP-046,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0642,salesforce_opportunities,SF-OPP-047,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0643,salesforce_opportunities,SF-OPP-047,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0644,salesforce_opportunities,SF-OPP-048,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0645,salesforce_opportunities,SF-OPP-048,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0646,salesforce_opportunities,SF-OPP-049,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0647,salesforce_opportunities,SF-OPP-049,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0648,salesforce_opportunities,SF-OPP-050,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0649,salesforce_opportunities,SF-OPP-050,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0650,salesforce_opportunities,SF-OPP-051,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0651,salesforce_opportunities,SF-OPP-051,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0652,salesforce_opportunities,SF-OPP-052,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0653,salesforce_opportunities,SF-OPP-052,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0654,salesforce_opportunities,SF-OPP-053,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0655,salesforce_opportunities,SF-OPP-053,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0656,salesforce_opportunities,SF-OPP-054,past_close_date,close_date,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0657,salesforce_opportunities,SF-OPP-054,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0658,salesforce_opportunities,SF-OPP-055,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0659,salesforce_opportunities,SF-OPP-056,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0660,salesforce_opportunities,SF-OPP-056,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0661,salesforce_opportunities,SF-OPP-057,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0662,salesforce_opportunities,SF-OPP-057,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0663,salesforce_opportunities,SF-OPP-058,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0664,salesforce_opportunities,SF-OPP-058,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0665,salesforce_opportunities,SF-OPP-059,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0666,salesforce_opportunities,SF-OPP-059,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0667,salesforce_opportunities,SF-OPP-060,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0668,salesforce_opportunities,SF-OPP-060,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0669,salesforce_opportunities,SF-OPP-061,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0670,salesforce_opportunities,SF-OPP-061,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0671,salesforce_opportunities,SF-OPP-062,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0672,salesforce_opportunities,SF-OPP-062,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0673,salesforce_opportunities,SF-OPP-063,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0674,salesforce_opportunities,SF-OPP-063,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0675,salesforce_opportunities,SF-OPP-064,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0676,salesforce_opportunities,SF-OPP-064,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0677,salesforce_opportunities,SF-OPP-065,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0678,salesforce_opportunities,SF-OPP-065,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0679,salesforce_opportunities,SF-OPP-066,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0680,salesforce_opportunities,SF-OPP-066,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0681,salesforce_opportunities,SF-OPP-067,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0682,salesforce_opportunities,SF-OPP-067,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0683,salesforce_opportunities,SF-OPP-068,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0684,salesforce_opportunities,SF-OPP-068,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0685,salesforce_opportunities,SF-OPP-069,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0686,salesforce_opportunities,SF-OPP-069,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0687,salesforce_opportunities,SF-OPP-070,missing_attribution,campaign_id_or_source,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0688,salesforce_opportunities,SF-OPP-070,inactive_opp_owner,opp_owner,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0689,salesforce_opportunities,SF-OPP-071,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0690,salesforce_opportunities,SF-OPP-072,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0691,salesforce_opportunities,SF-OPP-073,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0692,salesforce_opportunities,SF-OPP-074,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0693,salesforce_opportunities,SF-OPP-075,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0694,salesforce_opportunities,SF-OPP-076,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0695,salesforce_opportunities,SF-OPP-077,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0696,salesforce_opportunities,SF-OPP-078,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0697,salesforce_opportunities,SF-OPP-079,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0698,salesforce_opportunities,SF-OPP-080,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0699,salesforce_opportunities,SF-OPP-081,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0700,salesforce_opportunities,SF-OPP-082,missing_hubspot_mirror,hs_deal_id,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0701,salesforce_opportunities,SF-OPP-271,lost_without_reason,loss_reason,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0702,salesforce_opportunities,SF-OPP-272,lost_without_reason,loss_reason,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0703,salesforce_opportunities,SF-OPP-273,lost_without_reason,loss_reason,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0704,salesforce_opportunities,SF-OPP-274,lost_without_reason,loss_reason,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0705,salesforce_opportunities,SF-OPP-275,lost_without_reason,loss_reason,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0706,salesforce_opportunities,SF-OPP-276,lost_without_reason,loss_reason,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0707,salesforce_opportunities,SF-OPP-277,lost_without_reason,loss_reason,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0708,salesforce_opportunities,SF-OPP-278,lost_without_reason,loss_reason,review,none,P2,"planted opportunity defect, clustered on purpose"
+D0709,salesforce_opportunities,SF-OPP-279,lost_without_reason,loss_reason,review,none,P2,"planted opportunity defect, clustered on purpose"

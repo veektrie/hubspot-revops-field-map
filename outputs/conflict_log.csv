@@ -1,0 +1,475 @@
+record_id,field,hubspot_value,salesforce_value,winner,status,rule,write_target,severity,explanation
+HS-0001,owner,owner_23,owner_23,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0011,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0013,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0014,owner,latam_ent_pool,owner_17,owner_17,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0016,email,omar.fixture16@acct003.invalid,old.address9@acct003.invalid,omar.fixture16@acct003.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0023,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0024,email,sam.synthetic24@acct004.invalid,old.address22@acct004.invalid,sam.synthetic24@acct004.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0026,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0027,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0032,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0033,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0035,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0040,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0052,owner,smb_pooled_queue,owner_08,owner_08,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0056,email,ruth.testcase56@acct010.invalid,old.address5@acct010.invalid,ruth.testcase56@acct010.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0061,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0075,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0079,sf_account_id,001synth0014,001synth0255,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0080,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0087,job_title,,Growth Lead,Growth Lead,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-0090,owner,owner_24,owner_24,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0097,email,nina.testcase97@acct017.invalid,old.address11@acct017.invalid,nina.testcase97@acct017.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0104,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0107,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0112,sf_account_id,001synth0019,001synth0144,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0113,email,elena.synthetic113@acct019.invalid,old.address25@acct019.invalid,elena.synthetic113@acct019.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0120,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0121,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0127,email,jordan.fictional127@acct022.invalid,old.address19@acct022.invalid,jordan.fictional127@acct022.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0129,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0134,segment,enterprise,smb,smb,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0136,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0142,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0143,sf_account_id,001synth0024,001synth0007,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0144,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0148,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0152,consent_status,legitimate_interest,do-not-email,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0155,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0158,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0165,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0172,owner,emea_mm_pool,owner_10,owner_10,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0177,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0180,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0181,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0185,owner,emea_mm_pool,owner_15,owner_15,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0192,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0195,email,zara.fixture195@acct033.invalid,alternate8@acct033.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-0197,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0199,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0207,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0209,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0210,sf_account_id,001synth0035,001synth0068,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0212,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0213,region,APAC,EMEA,EMEA,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0220,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0224,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0228,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0231,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0234,owner,owner_23,owner_23,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0238,email,kofi.fictional238@acct040.invalid,alternate1@acct040.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-0240,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0244,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0250,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0252,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0255,owner,emea_ent_pool,owner_15,owner_15,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0258,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0259,job_title,CMO,,CMO,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-0260,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0264,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0265,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0266,owner,smb_pooled_queue,owner_11,owner_11,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0267,email,nina.synthetic267@acct045.invalid,alternate7@acct045.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-0272,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0279,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0282,owner,owner_22,owner_22,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0285,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0296,job_title,CMO,,CMO,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-0304,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0309,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0311,sf_account_id,001synth0052,001synth0031,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0312,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0319,sf_account_id,001synth0054,001synth0135,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0328,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0332,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0334,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0335,region,APAC,LATAM,LATAM,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0341,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0345,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0351,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0360,job_title,Growth Lead,,Growth Lead,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-0371,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0373,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0375,job_title,,VP Sales,VP Sales,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-0379,owner,owner_24,owner_24,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0389,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0393,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0404,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0405,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0406,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0411,job_title,Growth Lead,,Growth Lead,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-0413,owner,smb_pooled_queue,owner_13,owner_13,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0423,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0428,owner,emea_mm_pool,owner_12,owner_12,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0432,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0433,owner,smb_pooled_queue,owner_19,owner_19,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0436,email,aisha.synthetic436@acct073.invalid,old.address21@acct073.invalid,aisha.synthetic436@acct073.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0440,email,omar.synthetic440@acct074.invalid,old.address29@acct074.invalid,omar.synthetic440@acct074.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0443,email,grace.fixture443@acct074.invalid,old.address0@acct074.invalid,grace.fixture443@acct074.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0445,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0446,email,ben.illustrative446@acct075.invalid,old.address28@acct075.invalid,ben.illustrative446@acct075.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0453,owner,owner_24,owner_24,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0464,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0467,sf_account_id,001synth0078,001synth0169,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0468,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0473,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0474,owner,amer_ent_pool,owner_02,owner_02,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0475,owner,latam_pool,owner_07,owner_07,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0486,owner,owner_23,owner_23,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0498,owner,emea_mm_pool,owner_14,owner_14,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0501,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0502,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0507,email,lucas.synthetic507@acct085.invalid,old.address15@acct085.invalid,lucas.synthetic507@acct085.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0508,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0512,region,APAC,AMER,AMER,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0516,job_title,Founder,,Founder,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-0521,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0523,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0528,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0532,owner,emea_mm_pool,owner_20,owner_20,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0539,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0547,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0551,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0552,owner,owner_24,owner_24,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0553,sf_account_id,001synth0093,001synth0207,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0558,owner,emea_mm_pool,owner_04,owner_04,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0564,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0565,region,APAC,AMER,AMER,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0566,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0571,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0575,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0576,owner,emea_mm_pool,owner_10,owner_10,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0577,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0585,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0586,region,APAC,EMEA,EMEA,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0587,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0588,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0593,region,APAC,AMER,AMER,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0596,email,grace.sample596@acct100.invalid,alternate0@acct100.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-0600,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0604,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0609,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0612,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0613,owner,amer_mm_pool,owner_09,owner_09,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0616,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0618,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0620,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0621,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0623,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0625,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0628,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0642,owner,smb_pooled_queue,owner_03,owner_03,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0643,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0644,job_title,,VP Growth,VP Growth,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-0650,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0651,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0654,sf_account_id,001synth0109,001synth0170,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0657,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0662,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0665,owner,smb_pooled_queue,owner_11,owner_11,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0672,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0673,email,kofi.synthetic673@acct113.invalid,old.address7@acct113.invalid,kofi.synthetic673@acct113.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0674,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0683,owner,smb_pooled_queue,owner_13,owner_13,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0688,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0693,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0695,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0705,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0706,job_title,,CMO,CMO,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-0710,email,nina.mock710@acct119.invalid,old.address16@acct119.invalid,nina.mock710@acct119.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0713,email,grace.placeholder713@acct119.invalid,old.address4@acct119.invalid,grace.placeholder713@acct119.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0714,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0716,owner,smb_pooled_queue,owner_09,owner_09,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0720,region,APAC,EMEA,EMEA,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0726,email,jordan.sample726@acct121.invalid,old.address12@acct121.invalid,jordan.sample726@acct121.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0727,owner,owner_21,owner_21,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0730,consent_status,legitimate_interest,optout,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0731,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0733,owner,smb_pooled_queue,owner_06,owner_06,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0734,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0739,email,ivy.demo739@acct124.invalid,old.address27@acct124.invalid,ivy.demo739@acct124.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0743,owner,amer_mm_pool,owner_04,owner_04,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0744,sf_account_id,001synth0124,001synth0260,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0746,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0747,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0754,email,elena.illustrative754@acct126.invalid,old.address20@acct126.invalid,elena.illustrative754@acct126.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0759,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0761,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0762,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0763,email,lena.placeholder763@acct128.invalid,old.address24@acct128.invalid,lena.placeholder763@acct128.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0767,segment,smb,enterprise,enterprise,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0771,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0773,sf_account_id,001synth0129,001synth0097,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0777,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0780,owner,emea_mm_pool,owner_03,owner_03,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0786,owner,owner_23,owner_23,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0789,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0793,owner,amer_ent_pool,owner_20,owner_20,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0796,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-0801,sf_account_id,001synth0134,001synth0191,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0805,owner,emea_mm_pool,owner_06,owner_06,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0806,sf_account_id,001synth0135,001synth0256,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0807,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0815,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0816,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0822,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0823,owner,owner_21,owner_21,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0829,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0836,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0843,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0848,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0856,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0860,email,lucas.example860@acct144.invalid,old.address8@acct144.invalid,lucas.example860@acct144.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0862,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0863,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0865,job_title,,Growth Lead,Growth Lead,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-0868,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0870,owner,owner_22,owner_22,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0871,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-0877,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-0878,sf_account_id,001synth0147,001synth0112,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0881,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0882,email,maya.testcase882@acct147.invalid,old.address17@acct147.invalid,maya.testcase882@acct147.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0883,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0887,owner,emea_mm_pool,owner_18,owner_18,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0891,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0895,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0898,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0902,owner,owner_22,owner_22,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0903,email,sam.fictional903@acct151.invalid,old.address6@acct151.invalid,sam.fictional903@acct151.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0905,email,hugo.example905@acct151.invalid,old.address13@acct151.invalid,hugo.example905@acct151.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0907,email,ben.testcase907@acct152.invalid,old.address23@acct152.invalid,ben.testcase907@acct152.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0909,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0910,region,APAC,AMER,AMER,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0911,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0913,job_title,RevOps Manager,,RevOps Manager,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-0915,owner,apac_pool,owner_02,owner_02,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-0917,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0920,job_title,,VP Growth,VP Growth,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-0921,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-0929,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0933,email,hugo.fixture933@acct156.invalid,alternate4@acct156.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-0934,email,ruth.example934@acct156.invalid,old.address26@acct156.invalid,ruth.example934@acct156.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0937,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0948,sf_account_id,001synth0158,001synth0212,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-0952,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-0963,owner,owner_22,owner_22,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0970,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-0972,region,APAC,AMER,AMER,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0973,region,APAC,EMEA,EMEA,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0978,email,lucas.illustrative978@acct163.invalid,old.address1@acct163.invalid,lucas.illustrative978@acct163.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-0979,job_title,Marketing Director,,Marketing Director,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-0981,segment,smb,enterprise,enterprise,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-0986,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-0996,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-0997,owner,owner_21,owner_21,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-0999,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1001,owner,smb_pooled_queue,owner_17,owner_17,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1006,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1007,job_title,Marketing Director,,Marketing Director,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-1010,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1014,consent_status,legitimate_interest,Opted_Out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1016,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1021,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1023,owner,owner_21,owner_21,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-1027,owner,owner_21,owner_21,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-1028,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1030,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1036,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1040,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1052,sf_account_id,001synth0176,001synth0214,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-1056,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1067,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-1071,email,priya.fictional1071@acct179.invalid,alternate9@acct179.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-1075,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1083,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1087,region,APAC,EMEA,EMEA,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1091,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-1095,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1099,owner,emea_mm_pool,owner_01,owner_01,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1101,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1107,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1118,owner,amer_mm_pool,owner_16,owner_16,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1119,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1121,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1134,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1136,owner,emea_ent_pool,owner_18,owner_18,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1137,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1138,email,ruth.placeholder1138@acct190.invalid,old.address10@acct190.invalid,ruth.placeholder1138@acct190.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-1141,consent_status,legitimate_interest,UNSUBSCRIBED,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1142,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1143,consent_status,legitimate_interest,opted_out ,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1154,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1166,email,maya.example1166@acct195.invalid,old.address14@acct195.invalid,maya.example1166@acct195.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-1171,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1172,owner,owner_22,owner_22,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-1174,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1176,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1180,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1181,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1183,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1186,segment,enterprise,smb,smb,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1196,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1201,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1202,owner,emea_mm_pool,owner_08,owner_08,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1206,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1209,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1212,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-1219,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1222,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1223,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1224,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1225,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1226,job_title,CMO,,CMO,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-1228,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1229,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1231,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1234,job_title,,Marketing Director,Marketing Director,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-1236,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1238,job_title,,VP Sales,VP Sales,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-1240,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-1246,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-1247,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1249,region,APAC,EMEA,EMEA,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1253,sf_account_id,001synth0209,001synth0127,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-1256,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1259,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1261,email,omar.illustrative1261@acct211.invalid,alternate3@acct211.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-1264,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1266,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1268,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1270,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1272,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1276,owner,emea_mm_pool,owner_07,owner_07,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1277,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1280,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1284,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1295,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1296,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1303,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1313,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1317,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1319,job_title,,VP Sales,VP Sales,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-1323,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1324,sf_account_id,001synth0221,001synth0240,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-1330,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1331,owner,amer_ent_pool,owner_05,owner_05,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1341,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1343,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1349,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1352,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1355,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1356,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1359,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-1362,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-1365,email,maya.testcase1365@acct228.invalid,old.address2@acct228.invalid,maya.testcase1365@acct228.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-1366,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1369,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1373,owner,amer_mm_pool,owner_05,owner_05,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1378,email,grace.testcase1378@acct230.invalid,old.address18@acct230.invalid,grace.testcase1378@acct230.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-1379,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1388,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1392,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1397,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1402,job_title,Growth Manager,VP Growth,VP Growth,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1429,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1433,segment,enterprise,mid-market,mid-market,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1437,owner,amer_mm_pool,owner_01,owner_01,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1448,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1452,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1456,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1459,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-1460,job_title,,Growth Lead,Growth Lead,auto,empty_never_overwrites,hubspot,P3,"HubSpot blank, present value kept"
+HS-1470,owner,emea_mm_pool,owner_12,owner_12,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1472,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1476,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1480,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1485,owner,smb_pooled_queue,owner_19,owner_19,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1486,segment,enterprise,smb,smb,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1495,owner,owner_23,owner_23,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-1496,owner,owner_24,owner_24,,review,inactive_owner,none,P2,"qualified record owned by an inactive owner, reassign before SLA and forecast reviews"
+HS-1500,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1506,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1507,email,ruth.mock1507@acct252.invalid,old.address3@acct252.invalid,ruth.mock1507@acct252.invalid,auto,verified_email_wins,salesforce,P3,only the HubSpot email is verified valid
+HS-1515,email,sam.sample1515@acct253.invalid,alternate5@acct253.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-1521,email,noah.fixture1521@acct254.invalid,alternate2@acct254.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-1525,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1527,email,ivy.placeholder1527@acct255.invalid,alternate6@acct255.invalid,,review,verified_email_wins,none,P1,"both or neither email verified, human review, a wrong pick splits engagement history"
+HS-1530,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1537,sf_account_id,001synth0257,001synth0039,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-1538,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1546,region,APAC,EMEA,EMEA,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1549,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1551,lifecycle_stage,mql,sql,sql,auto,furthest_forward_wins,hubspot,P3,"furthest lifecycle stage wins, stale sync must not demote"
+HS-1554,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1556,job_title,VP Growth,Growth Manager,VP Growth,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1557,sql_date,2026-12-12,2026-11-24,2026-11-24,auto,first_value_wins,hubspot,P3,"earliest stage date is history, later value is a backfill or re-import"
+HS-1559,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1568,region,APAC,EMEA,EMEA,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1570,sf_account_id,001synth0262,001synth0198,,review,id_pair_immutable,none,P1,"id mismatch needs human review, no write, flag record for merge audit"
+HS-1572,industry,other,fintech,fintech,auto,freshest_enrichment_wins,hubspot,P3,Salesforce side carries fresher vendor enrichment
+HS-1582,consent_status,legitimate_interest,opted_out,opted_out,auto,opt_out_always_wins,both,P3,suppression beats timestamps and source of truth
+HS-1586,lifecycle_stage,lead,sql,lead,auto,documented_recycle,salesforce,P3,"recycle with reason and newer timestamp, demotion is the truth"
+HS-1587,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1591,original_source,outbound_sequence,paid_search,outbound_sequence,auto,first_value_wins,salesforce,P3,"earliest capture is the original, later write is usually a re-import overwriting origin"
+HS-1595,industry,fintech,other,fintech,auto,freshest_enrichment_wins,salesforce,P3,HubSpot side carries fresher or equal vendor enrichment
+HS-1596,job_title,VP Sales,,VP Sales,auto,empty_never_overwrites,salesforce,P3,"Salesforce blank, present value kept"
+HS-1600,region,APAC,LATAM,LATAM,auto,derived_field_recompute,both,P3,"recomputed from source fields at the owning system, stored copies are read only mirrors"
+HS-1606,lifecycle_stage,lead,sql,,review,undocumented_demotion,none,P2,"newer record demotes the lifecycle outside a documented recycle, human review before reporting moves"
+HS-1614,owner,emea_mm_pool,owner_14,owner_14,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+HS-1615,owner,amer_mm_pool,owner_16,owner_16,auto,owner_after_sql_salesforce,hubspot,P3,"sales owns the record from SQL, Salesforce owner wins"
+SF-OPP-001,opp_amount,12944,15229,15229,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-002,opp_amount,17875,25537,25537,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-003,opp_amount,106356,81813,81813,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-004,opp_amount,120920,142259,142259,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-005,opp_amount,41542,31956,31956,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-006,opp_amount,40744,47935,47935,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-007,opp_amount,320086,278336,278336,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-008,opp_amount,57743,82491,82491,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-009,opp_amount,10389,9034,9034,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-010,opp_amount,28978,34092,34092,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-011,opp_amount,99661,117249,117249,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-012,opp_amount,13529,15917,15917,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-013,opp_amount,95113,82707,82707,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-014,opp_amount,17171,24531,24531,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-015,opp_amount,480119,369323,369323,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-016,opp_amount,159000,227144,227144,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-017,opp_amount,83915,64550,64550,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-018,opp_amount,151485,116527,116527,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-019,opp_amount,61355,72183,72183,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-020,opp_amount,72964,63447,63447,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-021,opp_amount,23791,18301,18301,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-021,deal_stage_hs,qualification,discovery,discovery,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-022,opp_amount,31318,36845,36845,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-022,deal_stage_hs,discovery,proposal,proposal,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-023,opp_amount,37399,28769,28769,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-023,deal_stage_hs,qualification,discovery,discovery,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-024,opp_amount,5604,8007,8007,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-024,deal_stage_hs,proposal,negotiation,negotiation,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-025,opp_amount,161091,230131,230131,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-025,deal_stage_hs,discovery,qualification,qualification,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-026,opp_amount,379680,446683,446683,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-026,deal_stage_hs,discovery,qualification,qualification,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-027,opp_amount,34186,29727,29727,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-027,deal_stage_hs,discovery,qualification,qualification,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-028,opp_amount,28797,25041,25041,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-028,deal_stage_hs,proposal,negotiation,negotiation,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-029,opp_amount,76059,108657,108657,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-029,deal_stage_hs,discovery,qualification,qualification,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-030,opp_amount,73079,85976,85976,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-030,deal_stage_hs,discovery,qualification,qualification,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-031,opp_amount,100921,118731,118731,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-031,deal_stage_hs,qualification,discovery,discovery,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-032,opp_amount,150892,116071,116071,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-032,deal_stage_hs,discovery,proposal,proposal,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-033,opp_amount,134620,103554,103554,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-033,deal_stage_hs,discovery,qualification,qualification,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-034,opp_amount,24915,19166,19166,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-034,deal_stage_hs,discovery,qualification,qualification,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-035,opp_amount,36077,31372,31372,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-035,deal_stage_hs,qualification,discovery,discovery,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-036,opp_amount,45254,53241,53241,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-036,deal_stage_hs,discovery,proposal,proposal,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-037,deal_stage_hs,qualification,discovery,discovery,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field
+SF-OPP-038,deal_stage_hs,discovery,qualification,qualification,auto,salesforce_wins,hubspot,P3,Salesforce is source of truth for this field

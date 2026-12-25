@@ -1,0 +1,401 @@
+hs_company_id,company,domain,industry,employee_band,segment,country,region,account_tier
+hsco_0001,Synthetic Account 001,acct001.invalid,healthcare,11_50,smb,United States,AMER,tier_3
+hsco_0002,Synthetic Account 002,acct002.invalid,payments,1001_5000,enterprise,France,EMEA,tier_1
+hsco_0003,Synthetic Account 003,acct003.invalid,healthcare,1001_5000,enterprise,Mexico,LATAM,tier_1
+hsco_0004,Synthetic Account 004,acct004.invalid,fintech,51_200,mid-market,United States,AMER,tier_2
+hsco_0005,Synthetic Account 005,acct005.invalid,saas,1_10,smb,Australia,APAC,tier_3
+hsco_0006,Synthetic Account 006,acct006.invalid,retail,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0007,Synthetic Account 007,acct007.invalid,retail,5000_plus,enterprise,Netherlands,EMEA,tier_1
+hsco_0008,Synthetic Account 008,acct008.invalid,manufacturing,11_50,smb,Singapore,APAC,tier_3
+hsco_0009,Synthetic Account 009,acct009.invalid,payments,11_50,smb,Mexico,LATAM,tier_3
+hsco_0010,Synthetic Account 010,acct010.invalid,healthcare,1001_5000,enterprise,Singapore,APAC,tier_1
+hsco_0011,Synthetic Account 011,acct011.invalid,other,201_1000,mid-market,Netherlands,EMEA,tier_2
+hsco_0012,Synthetic Account 012,acct012.invalid,saas,11_50,smb,France,EMEA,tier_3
+hsco_0013,Synthetic Account 013,acct013.invalid,retail,1001_5000,enterprise,Australia,APAC,tier_1
+hsco_0014,Synthetic Account 014,acct014.invalid,saas,51_200,mid-market,Netherlands,EMEA,tier_2
+hsco_0015,Synthetic Account 015,acct015.invalid,retail,51_200,mid-market,France,EMEA,tier_2
+hsco_0016,Synthetic Account 016,acct016.invalid,retail,201_1000,mid-market,India,APAC,tier_2
+hsco_0017,Synthetic Account 017,acct017.invalid,payments,201_1000,mid-market,Brazil,LATAM,tier_2
+hsco_0018,Synthetic Account 018,acct018.invalid,manufacturing,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0019,Synthetic Account 019,acct019.invalid,retail,201_1000,mid-market,Germany,EMEA,tier_2
+hsco_0020,Synthetic Account 020,acct020.invalid,other,201_1000,mid-market,Germany,EMEA,tier_2
+hsco_0021,Synthetic Account 021,acct021.invalid,healthcare,201_1000,mid-market,United States,AMER,tier_2
+hsco_0022,Synthetic Account 022,acct022.invalid,saas,51_200,mid-market,France,EMEA,tier_2
+hsco_0023,Synthetic Account 023,acct023.invalid,manufacturing,11_50,smb,Canada,AMER,tier_3
+hsco_0024,Synthetic Account 024,acct024.invalid,payments,201_1000,mid-market,South Africa,EMEA,tier_2
+hsco_0025,Synthetic Account 025,acct025.invalid,saas,51_200,mid-market,Canada,AMER,tier_2
+hsco_0026,Synthetic Account 026,acct026.invalid,other,11_50,smb,United States,AMER,tier_3
+hsco_0027,Synthetic Account 027,acct027.invalid,manufacturing,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0028,Synthetic Account 028,acct028.invalid,retail,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0029,Synthetic Account 029,acct029.invalid,manufacturing,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0030,Synthetic Account 030,acct030.invalid,retail,51_200,mid-market,India,APAC,tier_2
+hsco_0031,Synthetic Account 031,acct031.invalid,payments,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0032,Synthetic Account 032,acct032.invalid,other,201_1000,mid-market,Nigeria,EMEA,tier_2
+hsco_0033,Synthetic Account 033,acct033.invalid,other,51_200,mid-market,United States,AMER,tier_2
+hsco_0034,Synthetic Account 034,acct034.invalid,saas,201_1000,mid-market,United States,AMER,tier_2
+hsco_0035,Synthetic Account 035,acct035.invalid,healthcare,51_200,mid-market,France,EMEA,tier_2
+hsco_0036,Synthetic Account 036,acct036.invalid,manufacturing,51_200,mid-market,Netherlands,EMEA,tier_2
+hsco_0037,Synthetic Account 037,acct037.invalid,healthcare,1001_5000,enterprise,United States,AMER,tier_1
+hsco_0038,Synthetic Account 038,acct038.invalid,manufacturing,201_1000,mid-market,India,APAC,tier_2
+hsco_0039,Synthetic Account 039,acct039.invalid,retail,11_50,smb,United States,AMER,tier_3
+hsco_0040,Synthetic Account 040,acct040.invalid,other,1001_5000,enterprise,Canada,AMER,tier_1
+hsco_0041,Synthetic Account 041,acct041.invalid,saas,51_200,mid-market,United States,AMER,tier_2
+hsco_0042,Synthetic Account 042,acct042.invalid,payments,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0043,Synthetic Account 043,acct043.invalid,saas,1001_5000,enterprise,Netherlands,EMEA,tier_1
+hsco_0044,Synthetic Account 044,acct044.invalid,manufacturing,5000_plus,enterprise,United Kingdom,EMEA,tier_1
+hsco_0045,Synthetic Account 045,acct045.invalid,payments,1_10,smb,India,APAC,tier_3
+hsco_0046,Synthetic Account 046,acct046.invalid,healthcare,201_1000,mid-market,Japan,APAC,tier_2
+hsco_0047,Synthetic Account 047,acct047.invalid,healthcare,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0048,Synthetic Account 048,acct048.invalid,fintech,1_10,smb,Japan,APAC,tier_3
+hsco_0049,Synthetic Account 049,acct049.invalid,manufacturing,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0050,Synthetic Account 050,acct050.invalid,saas,201_1000,mid-market,India,APAC,tier_2
+hsco_0051,Synthetic Account 051,acct051.invalid,healthcare,51_200,mid-market,United States,AMER,tier_2
+hsco_0052,Synthetic Account 052,acct052.invalid,healthcare,201_1000,mid-market,Australia,APAC,tier_2
+hsco_0053,Synthetic Account 053,acct053.invalid,manufacturing,1001_5000,enterprise,Germany,EMEA,tier_1
+hsco_0054,Synthetic Account 054,acct054.invalid,payments,51_200,mid-market,United States,AMER,tier_2
+hsco_0055,Synthetic Account 055,acct055.invalid,retail,201_1000,mid-market,Netherlands,EMEA,tier_2
+hsco_0056,Synthetic Account 056,acct056.invalid,saas,51_200,mid-market,Brazil,LATAM,tier_2
+hsco_0057,Synthetic Account 057,acct057.invalid,manufacturing,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0058,Synthetic Account 058,acct058.invalid,other,51_200,mid-market,Brazil,LATAM,tier_2
+hsco_0059,Synthetic Account 059,acct059.invalid,healthcare,201_1000,mid-market,France,EMEA,tier_2
+hsco_0060,Synthetic Account 060,acct060.invalid,manufacturing,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0061,Synthetic Account 061,acct061.invalid,payments,1_10,smb,United Kingdom,EMEA,tier_3
+hsco_0062,Synthetic Account 062,acct062.invalid,healthcare,1001_5000,enterprise,India,APAC,tier_1
+hsco_0063,Synthetic Account 063,acct063.invalid,other,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0064,Synthetic Account 064,acct064.invalid,fintech,11_50,smb,India,APAC,tier_3
+hsco_0065,Synthetic Account 065,acct065.invalid,payments,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0066,Synthetic Account 066,acct066.invalid,manufacturing,51_200,mid-market,India,APAC,tier_2
+hsco_0067,Synthetic Account 067,acct067.invalid,healthcare,201_1000,mid-market,Canada,AMER,tier_2
+hsco_0068,Synthetic Account 068,acct068.invalid,fintech,201_1000,mid-market,Singapore,APAC,tier_2
+hsco_0069,Synthetic Account 069,acct069.invalid,fintech,11_50,smb,Brazil,LATAM,tier_3
+hsco_0070,Synthetic Account 070,acct070.invalid,healthcare,5000_plus,enterprise,United States,AMER,tier_1
+hsco_0071,Synthetic Account 071,acct071.invalid,saas,11_50,smb,India,APAC,tier_3
+hsco_0072,Synthetic Account 072,acct072.invalid,retail,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0073,Synthetic Account 073,acct073.invalid,retail,11_50,smb,Brazil,LATAM,tier_3
+hsco_0074,Synthetic Account 074,acct074.invalid,other,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0075,Synthetic Account 075,acct075.invalid,payments,11_50,smb,United States,AMER,tier_3
+hsco_0076,Synthetic Account 076,acct076.invalid,healthcare,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0077,Synthetic Account 077,acct077.invalid,healthcare,51_200,mid-market,Mexico,LATAM,tier_2
+hsco_0078,Synthetic Account 078,acct078.invalid,retail,1001_5000,enterprise,United Kingdom,EMEA,tier_1
+hsco_0079,Synthetic Account 079,acct079.invalid,manufacturing,5000_plus,enterprise,United States,AMER,tier_1
+hsco_0080,Synthetic Account 080,acct080.invalid,manufacturing,51_200,mid-market,Brazil,LATAM,tier_2
+hsco_0081,Synthetic Account 081,acct081.invalid,retail,11_50,smb,France,EMEA,tier_3
+hsco_0082,Synthetic Account 082,acct082.invalid,saas,201_1000,mid-market,United States,AMER,tier_2
+hsco_0083,Synthetic Account 083,acct083.invalid,healthcare,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0084,Synthetic Account 084,acct084.invalid,payments,11_50,smb,Canada,AMER,tier_3
+hsco_0085,Synthetic Account 085,acct085.invalid,retail,5000_plus,enterprise,United Kingdom,EMEA,tier_1
+hsco_0086,Synthetic Account 086,acct086.invalid,manufacturing,1001_5000,enterprise,United States,AMER,tier_1
+hsco_0087,Synthetic Account 087,acct087.invalid,manufacturing,5000_plus,enterprise,United Kingdom,EMEA,tier_1
+hsco_0088,Synthetic Account 088,acct088.invalid,payments,201_1000,mid-market,United States,AMER,tier_2
+hsco_0089,Synthetic Account 089,acct089.invalid,manufacturing,51_200,mid-market,France,EMEA,tier_2
+hsco_0090,Synthetic Account 090,acct090.invalid,healthcare,201_1000,mid-market,Netherlands,EMEA,tier_2
+hsco_0091,Synthetic Account 091,acct091.invalid,healthcare,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0092,Synthetic Account 092,acct092.invalid,healthcare,51_200,mid-market,United States,AMER,tier_2
+hsco_0093,Synthetic Account 093,acct093.invalid,manufacturing,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0094,Synthetic Account 094,acct094.invalid,payments,201_1000,mid-market,Germany,EMEA,tier_2
+hsco_0095,Synthetic Account 095,acct095.invalid,other,51_200,mid-market,United States,AMER,tier_2
+hsco_0096,Synthetic Account 096,acct096.invalid,healthcare,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0097,Synthetic Account 097,acct097.invalid,retail,51_200,mid-market,United States,AMER,tier_2
+hsco_0098,Synthetic Account 098,acct098.invalid,saas,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0099,Synthetic Account 099,acct099.invalid,other,51_200,mid-market,United States,AMER,tier_2
+hsco_0100,Synthetic Account 100,acct100.invalid,manufacturing,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0101,Synthetic Account 101,acct101.invalid,payments,1_10,smb,United Kingdom,EMEA,tier_3
+hsco_0102,Synthetic Account 102,acct102.invalid,other,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0103,Synthetic Account 103,acct103.invalid,payments,51_200,mid-market,United States,AMER,tier_2
+hsco_0104,Synthetic Account 104,acct104.invalid,manufacturing,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0105,Synthetic Account 105,acct105.invalid,fintech,51_200,mid-market,United States,AMER,tier_2
+hsco_0106,Synthetic Account 106,acct106.invalid,retail,51_200,mid-market,Canada,AMER,tier_2
+hsco_0107,Synthetic Account 107,acct107.invalid,fintech,11_50,smb,Netherlands,EMEA,tier_3
+hsco_0108,Synthetic Account 108,acct108.invalid,payments,1001_5000,enterprise,Singapore,APAC,tier_1
+hsco_0109,Synthetic Account 109,acct109.invalid,fintech,51_200,mid-market,Brazil,LATAM,tier_2
+hsco_0110,Synthetic Account 110,acct110.invalid,fintech,51_200,mid-market,Brazil,LATAM,tier_2
+hsco_0111,Synthetic Account 111,acct111.invalid,other,11_50,smb,United States,AMER,tier_3
+hsco_0112,Synthetic Account 112,acct112.invalid,saas,51_200,mid-market,Canada,AMER,tier_2
+hsco_0113,Synthetic Account 113,acct113.invalid,payments,51_200,mid-market,Netherlands,EMEA,tier_2
+hsco_0114,Synthetic Account 114,acct114.invalid,healthcare,1_10,smb,India,APAC,tier_3
+hsco_0115,Synthetic Account 115,acct115.invalid,manufacturing,201_1000,mid-market,Singapore,APAC,tier_2
+hsco_0116,Synthetic Account 116,acct116.invalid,saas,11_50,smb,United States,AMER,tier_3
+hsco_0117,Synthetic Account 117,acct117.invalid,payments,51_200,mid-market,France,EMEA,tier_2
+hsco_0118,Synthetic Account 118,acct118.invalid,healthcare,51_200,mid-market,Australia,APAC,tier_2
+hsco_0119,Synthetic Account 119,acct119.invalid,retail,201_1000,mid-market,Germany,EMEA,tier_2
+hsco_0120,Synthetic Account 120,acct120.invalid,other,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0121,Synthetic Account 121,acct121.invalid,retail,1_10,smb,United Kingdom,EMEA,tier_3
+hsco_0122,Synthetic Account 122,acct122.invalid,healthcare,11_50,smb,United States,AMER,tier_3
+hsco_0123,Synthetic Account 123,acct123.invalid,manufacturing,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0124,Synthetic Account 124,acct124.invalid,healthcare,51_200,mid-market,United States,AMER,tier_2
+hsco_0125,Synthetic Account 125,acct125.invalid,retail,11_50,smb,Canada,AMER,tier_3
+hsco_0126,Synthetic Account 126,acct126.invalid,saas,51_200,mid-market,United States,AMER,tier_2
+hsco_0127,Synthetic Account 127,acct127.invalid,other,51_200,mid-market,United States,AMER,tier_2
+hsco_0128,Synthetic Account 128,acct128.invalid,saas,1001_5000,enterprise,France,EMEA,tier_1
+hsco_0129,Synthetic Account 129,acct129.invalid,saas,51_200,mid-market,United States,AMER,tier_2
+hsco_0130,Synthetic Account 130,acct130.invalid,fintech,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0131,Synthetic Account 131,acct131.invalid,saas,5000_plus,enterprise,Netherlands,EMEA,tier_1
+hsco_0132,Synthetic Account 132,acct132.invalid,manufacturing,1001_5000,enterprise,United Kingdom,EMEA,tier_1
+hsco_0133,Synthetic Account 133,acct133.invalid,fintech,5000_plus,enterprise,United States,AMER,tier_1
+hsco_0134,Synthetic Account 134,acct134.invalid,fintech,1_10,smb,United Kingdom,EMEA,tier_3
+hsco_0135,Synthetic Account 135,acct135.invalid,saas,51_200,mid-market,Netherlands,EMEA,tier_2
+hsco_0136,Synthetic Account 136,acct136.invalid,other,11_50,smb,Brazil,LATAM,tier_3
+hsco_0137,Synthetic Account 137,acct137.invalid,retail,51_200,mid-market,United States,AMER,tier_2
+hsco_0138,Synthetic Account 138,acct138.invalid,fintech,5000_plus,enterprise,United Kingdom,EMEA,tier_1
+hsco_0139,Synthetic Account 139,acct139.invalid,other,51_200,mid-market,Australia,APAC,tier_2
+hsco_0140,Synthetic Account 140,acct140.invalid,healthcare,11_50,smb,United States,AMER,tier_3
+hsco_0141,Synthetic Account 141,acct141.invalid,other,201_1000,mid-market,United States,AMER,tier_2
+hsco_0142,Synthetic Account 142,acct142.invalid,fintech,1_10,smb,United Kingdom,EMEA,tier_3
+hsco_0143,Synthetic Account 143,acct143.invalid,fintech,51_200,mid-market,South Africa,EMEA,tier_2
+hsco_0144,Synthetic Account 144,acct144.invalid,healthcare,1001_5000,enterprise,India,APAC,tier_1
+hsco_0145,Synthetic Account 145,acct145.invalid,other,1001_5000,enterprise,Germany,EMEA,tier_1
+hsco_0146,Synthetic Account 146,acct146.invalid,saas,1_10,smb,Nigeria,EMEA,tier_3
+hsco_0147,Synthetic Account 147,acct147.invalid,retail,11_50,smb,Singapore,APAC,tier_3
+hsco_0148,Synthetic Account 148,acct148.invalid,other,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0149,Synthetic Account 149,acct149.invalid,fintech,11_50,smb,United States,AMER,tier_3
+hsco_0150,Synthetic Account 150,acct150.invalid,other,201_1000,mid-market,United States,AMER,tier_2
+hsco_0151,Synthetic Account 151,acct151.invalid,saas,201_1000,mid-market,United States,AMER,tier_2
+hsco_0152,Synthetic Account 152,acct152.invalid,healthcare,51_200,mid-market,Canada,AMER,tier_2
+hsco_0153,Synthetic Account 153,acct153.invalid,manufacturing,51_200,mid-market,India,APAC,tier_2
+hsco_0154,Synthetic Account 154,acct154.invalid,payments,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0155,Synthetic Account 155,acct155.invalid,other,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0156,Synthetic Account 156,acct156.invalid,manufacturing,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0157,Synthetic Account 157,acct157.invalid,manufacturing,201_1000,mid-market,United States,AMER,tier_2
+hsco_0158,Synthetic Account 158,acct158.invalid,other,51_200,mid-market,France,EMEA,tier_2
+hsco_0159,Synthetic Account 159,acct159.invalid,fintech,201_1000,mid-market,United States,AMER,tier_2
+hsco_0160,Synthetic Account 160,acct160.invalid,fintech,51_200,mid-market,Nigeria,EMEA,tier_2
+hsco_0161,Synthetic Account 161,acct161.invalid,retail,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0162,Synthetic Account 162,acct162.invalid,payments,51_200,mid-market,Canada,AMER,tier_2
+hsco_0163,Synthetic Account 163,acct163.invalid,saas,11_50,smb,Netherlands,EMEA,tier_3
+hsco_0164,Synthetic Account 164,acct164.invalid,fintech,1001_5000,enterprise,Japan,APAC,tier_1
+hsco_0165,Synthetic Account 165,acct165.invalid,manufacturing,51_200,mid-market,Mexico,LATAM,tier_2
+hsco_0166,Synthetic Account 166,acct166.invalid,payments,1001_5000,enterprise,United Kingdom,EMEA,tier_1
+hsco_0167,Synthetic Account 167,acct167.invalid,fintech,11_50,smb,Germany,EMEA,tier_3
+hsco_0168,Synthetic Account 168,acct168.invalid,saas,201_1000,mid-market,Germany,EMEA,tier_2
+hsco_0169,Synthetic Account 169,acct169.invalid,fintech,201_1000,mid-market,Netherlands,EMEA,tier_2
+hsco_0170,Synthetic Account 170,acct170.invalid,payments,1001_5000,enterprise,France,EMEA,tier_1
+hsco_0171,Synthetic Account 171,acct171.invalid,retail,1_10,smb,United States,AMER,tier_3
+hsco_0172,Synthetic Account 172,acct172.invalid,fintech,5000_plus,enterprise,Nigeria,EMEA,tier_1
+hsco_0173,Synthetic Account 173,acct173.invalid,manufacturing,11_50,smb,France,EMEA,tier_3
+hsco_0174,Synthetic Account 174,acct174.invalid,healthcare,201_1000,mid-market,United States,AMER,tier_2
+hsco_0175,Synthetic Account 175,acct175.invalid,healthcare,1001_5000,enterprise,Canada,AMER,tier_1
+hsco_0176,Synthetic Account 176,acct176.invalid,retail,1001_5000,enterprise,United States,AMER,tier_1
+hsco_0177,Synthetic Account 177,acct177.invalid,payments,201_1000,mid-market,United States,AMER,tier_2
+hsco_0178,Synthetic Account 178,acct178.invalid,payments,11_50,smb,Singapore,APAC,tier_3
+hsco_0179,Synthetic Account 179,acct179.invalid,healthcare,1001_5000,enterprise,Nigeria,EMEA,tier_1
+hsco_0180,Synthetic Account 180,acct180.invalid,manufacturing,201_1000,mid-market,South Africa,EMEA,tier_2
+hsco_0181,Synthetic Account 181,acct181.invalid,healthcare,5000_plus,enterprise,India,APAC,tier_1
+hsco_0182,Synthetic Account 182,acct182.invalid,healthcare,201_1000,mid-market,Netherlands,EMEA,tier_2
+hsco_0183,Synthetic Account 183,acct183.invalid,other,1001_5000,enterprise,India,APAC,tier_1
+hsco_0184,Synthetic Account 184,acct184.invalid,retail,51_200,mid-market,France,EMEA,tier_2
+hsco_0185,Synthetic Account 185,acct185.invalid,other,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0186,Synthetic Account 186,acct186.invalid,payments,11_50,smb,India,APAC,tier_3
+hsco_0187,Synthetic Account 187,acct187.invalid,other,201_1000,mid-market,United States,AMER,tier_2
+hsco_0188,Synthetic Account 188,acct188.invalid,saas,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0189,Synthetic Account 189,acct189.invalid,manufacturing,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0190,Synthetic Account 190,acct190.invalid,other,1001_5000,enterprise,Netherlands,EMEA,tier_1
+hsco_0191,Synthetic Account 191,acct191.invalid,saas,1001_5000,enterprise,Nigeria,EMEA,tier_1
+hsco_0192,Synthetic Account 192,acct192.invalid,fintech,51_200,mid-market,United States,AMER,tier_2
+hsco_0193,Synthetic Account 193,acct193.invalid,manufacturing,1_10,smb,United States,AMER,tier_3
+hsco_0194,Synthetic Account 194,acct194.invalid,manufacturing,201_1000,mid-market,United States,AMER,tier_2
+hsco_0195,Synthetic Account 195,acct195.invalid,saas,51_200,mid-market,Singapore,APAC,tier_2
+hsco_0196,Synthetic Account 196,acct196.invalid,payments,1_10,smb,India,APAC,tier_3
+hsco_0197,Synthetic Account 197,acct197.invalid,other,51_200,mid-market,United States,AMER,tier_2
+hsco_0198,Synthetic Account 198,acct198.invalid,manufacturing,11_50,smb,France,EMEA,tier_3
+hsco_0199,Synthetic Account 199,acct199.invalid,other,51_200,mid-market,United States,AMER,tier_2
+hsco_0200,Synthetic Account 200,acct200.invalid,manufacturing,11_50,smb,United States,AMER,tier_3
+hsco_0201,Synthetic Account 201,acct201.invalid,retail,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0202,Synthetic Account 202,acct202.invalid,fintech,51_200,mid-market,Singapore,APAC,tier_2
+hsco_0203,Synthetic Account 203,acct203.invalid,payments,201_1000,mid-market,Canada,AMER,tier_2
+hsco_0204,Synthetic Account 204,acct204.invalid,manufacturing,1001_5000,enterprise,United Kingdom,EMEA,tier_1
+hsco_0205,Synthetic Account 205,acct205.invalid,payments,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0206,Synthetic Account 206,acct206.invalid,manufacturing,1001_5000,enterprise,Australia,APAC,tier_1
+hsco_0207,Synthetic Account 207,acct207.invalid,fintech,201_1000,mid-market,United States,AMER,tier_2
+hsco_0208,Synthetic Account 208,acct208.invalid,saas,201_1000,mid-market,Japan,APAC,tier_2
+hsco_0209,Synthetic Account 209,acct209.invalid,other,51_200,mid-market,France,EMEA,tier_2
+hsco_0210,Synthetic Account 210,acct210.invalid,saas,1001_5000,enterprise,Brazil,LATAM,tier_1
+hsco_0211,Synthetic Account 211,acct211.invalid,payments,201_1000,mid-market,Australia,APAC,tier_2
+hsco_0212,Synthetic Account 212,acct212.invalid,other,1001_5000,enterprise,Japan,APAC,tier_1
+hsco_0213,Synthetic Account 213,acct213.invalid,fintech,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0214,Synthetic Account 214,acct214.invalid,healthcare,51_200,mid-market,United States,AMER,tier_2
+hsco_0215,Synthetic Account 215,acct215.invalid,fintech,51_200,mid-market,Australia,APAC,tier_2
+hsco_0216,Synthetic Account 216,acct216.invalid,saas,5000_plus,enterprise,United Kingdom,EMEA,tier_1
+hsco_0217,Synthetic Account 217,acct217.invalid,retail,1001_5000,enterprise,Nigeria,EMEA,tier_1
+hsco_0218,Synthetic Account 218,acct218.invalid,saas,51_200,mid-market,Canada,AMER,tier_2
+hsco_0219,Synthetic Account 219,acct219.invalid,retail,51_200,mid-market,United States,AMER,tier_2
+hsco_0220,Synthetic Account 220,acct220.invalid,saas,1_10,smb,India,APAC,tier_3
+hsco_0221,Synthetic Account 221,acct221.invalid,payments,5000_plus,enterprise,India,APAC,tier_1
+hsco_0222,Synthetic Account 222,acct222.invalid,fintech,5000_plus,enterprise,United States,AMER,tier_1
+hsco_0223,Synthetic Account 223,acct223.invalid,retail,1001_5000,enterprise,United Kingdom,EMEA,tier_1
+hsco_0224,Synthetic Account 224,acct224.invalid,retail,1001_5000,enterprise,United States,AMER,tier_1
+hsco_0225,Synthetic Account 225,acct225.invalid,fintech,51_200,mid-market,Australia,APAC,tier_2
+hsco_0226,Synthetic Account 226,acct226.invalid,saas,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0227,Synthetic Account 227,acct227.invalid,saas,51_200,mid-market,United States,AMER,tier_2
+hsco_0228,Synthetic Account 228,acct228.invalid,healthcare,51_200,mid-market,United States,AMER,tier_2
+hsco_0229,Synthetic Account 229,acct229.invalid,retail,201_1000,mid-market,United States,AMER,tier_2
+hsco_0230,Synthetic Account 230,acct230.invalid,healthcare,11_50,smb,Netherlands,EMEA,tier_3
+hsco_0231,Synthetic Account 231,acct231.invalid,healthcare,1_10,smb,United Kingdom,EMEA,tier_3
+hsco_0232,Synthetic Account 232,acct232.invalid,saas,11_50,smb,United States,AMER,tier_3
+hsco_0233,Synthetic Account 233,acct233.invalid,manufacturing,51_200,mid-market,United States,AMER,tier_2
+hsco_0234,Synthetic Account 234,acct234.invalid,saas,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0235,Synthetic Account 235,acct235.invalid,manufacturing,201_1000,mid-market,United States,AMER,tier_2
+hsco_0236,Synthetic Account 236,acct236.invalid,manufacturing,11_50,smb,Brazil,LATAM,tier_3
+hsco_0237,Synthetic Account 237,acct237.invalid,saas,201_1000,mid-market,United States,AMER,tier_2
+hsco_0238,Synthetic Account 238,acct238.invalid,fintech,51_200,mid-market,United States,AMER,tier_2
+hsco_0239,Synthetic Account 239,acct239.invalid,saas,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0240,Synthetic Account 240,acct240.invalid,other,201_1000,mid-market,United States,AMER,tier_2
+hsco_0241,Synthetic Account 241,acct241.invalid,healthcare,51_200,mid-market,Netherlands,EMEA,tier_2
+hsco_0242,Synthetic Account 242,acct242.invalid,manufacturing,1001_5000,enterprise,Nigeria,EMEA,tier_1
+hsco_0243,Synthetic Account 243,acct243.invalid,saas,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0244,Synthetic Account 244,acct244.invalid,payments,51_200,mid-market,United States,AMER,tier_2
+hsco_0245,Synthetic Account 245,acct245.invalid,payments,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0246,Synthetic Account 246,acct246.invalid,saas,1001_5000,enterprise,United States,AMER,tier_1
+hsco_0247,Synthetic Account 247,acct247.invalid,saas,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0248,Synthetic Account 248,acct248.invalid,fintech,11_50,smb,Japan,APAC,tier_3
+hsco_0249,Synthetic Account 249,acct249.invalid,saas,5000_plus,enterprise,Germany,EMEA,tier_1
+hsco_0250,Synthetic Account 250,acct250.invalid,manufacturing,11_50,smb,Mexico,LATAM,tier_3
+hsco_0251,Synthetic Account 251,acct251.invalid,retail,201_1000,mid-market,Mexico,LATAM,tier_2
+hsco_0252,Synthetic Account 252,acct252.invalid,payments,201_1000,mid-market,Singapore,APAC,tier_2
+hsco_0253,Synthetic Account 253,acct253.invalid,payments,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0254,Synthetic Account 254,acct254.invalid,retail,201_1000,mid-market,Germany,EMEA,tier_2
+hsco_0255,Synthetic Account 255,acct255.invalid,other,201_1000,mid-market,United States,AMER,tier_2
+hsco_0256,Synthetic Account 256,acct256.invalid,saas,201_1000,mid-market,Singapore,APAC,tier_2
+hsco_0257,Synthetic Account 257,acct257.invalid,other,51_200,mid-market,United States,AMER,tier_2
+hsco_0258,Synthetic Account 258,acct258.invalid,other,11_50,smb,Germany,EMEA,tier_3
+hsco_0259,Synthetic Account 259,acct259.invalid,other,201_1000,mid-market,United States,AMER,tier_2
+hsco_0260,Synthetic Account 260,acct260.invalid,fintech,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0261,Synthetic Account 261,acct261.invalid,other,201_1000,mid-market,Germany,EMEA,tier_2
+hsco_0262,Synthetic Account 262,acct262.invalid,payments,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0263,Synthetic Account 263,acct263.invalid,fintech,51_200,mid-market,United States,AMER,tier_2
+hsco_0264,Synthetic Account 264,acct264.invalid,healthcare,11_50,smb,Nigeria,EMEA,tier_3
+hsco_0265,Synthetic Account 265,acct265.invalid,other,5000_plus,enterprise,Singapore,APAC,tier_1
+hsco_0266,Synthetic Account 266,acct266.invalid,healthcare,1001_5000,enterprise,United Kingdom,EMEA,tier_1
+hsco_0267,Synthetic Account 267,acct267.invalid,healthcare,5000_plus,enterprise,Mexico,LATAM,tier_1
+hsco_0268,Synthetic Account 268,acct268.invalid,payments,11_50,smb,Australia,APAC,tier_3
+hsco_0269,Synthetic Account 269,acct269.invalid,retail,201_1000,mid-market,Nigeria,EMEA,tier_2
+hsco_0270,Synthetic Account 270,acct270.invalid,other,51_200,mid-market,United States,AMER,tier_2
+hsco_0271,Synthetic Account 271,acct271.invalid,payments,1_10,smb,Canada,AMER,tier_3
+hsco_0272,Synthetic Account 272,acct272.invalid,retail,51_200,mid-market,Brazil,LATAM,tier_2
+hsco_0273,Synthetic Account 273,acct273.invalid,healthcare,51_200,mid-market,France,EMEA,tier_2
+hsco_0274,Synthetic Account 274,acct274.invalid,payments,1001_5000,enterprise,Germany,EMEA,tier_1
+hsco_0275,Synthetic Account 275,acct275.invalid,saas,5000_plus,enterprise,Canada,AMER,tier_1
+hsco_0276,Synthetic Account 276,acct276.invalid,payments,11_50,smb,India,APAC,tier_3
+hsco_0277,Synthetic Account 277,acct277.invalid,saas,51_200,mid-market,France,EMEA,tier_2
+hsco_0278,Synthetic Account 278,acct278.invalid,manufacturing,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0279,Synthetic Account 279,acct279.invalid,other,201_1000,mid-market,United States,AMER,tier_2
+hsco_0280,Synthetic Account 280,acct280.invalid,saas,51_200,mid-market,India,APAC,tier_2
+hsco_0281,Synthetic Account 281,acct281.invalid,payments,11_50,smb,United States,AMER,tier_3
+hsco_0282,Synthetic Account 282,acct282.invalid,manufacturing,201_1000,mid-market,United States,AMER,tier_2
+hsco_0283,Synthetic Account 283,acct283.invalid,manufacturing,5000_plus,enterprise,Germany,EMEA,tier_1
+hsco_0284,Synthetic Account 284,acct284.invalid,retail,1001_5000,enterprise,Canada,AMER,tier_1
+hsco_0285,Synthetic Account 285,acct285.invalid,fintech,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0286,Synthetic Account 286,acct286.invalid,payments,1_10,smb,Nigeria,EMEA,tier_3
+hsco_0287,Synthetic Account 287,acct287.invalid,fintech,1001_5000,enterprise,Singapore,APAC,tier_1
+hsco_0288,Synthetic Account 288,acct288.invalid,healthcare,1001_5000,enterprise,United States,AMER,tier_1
+hsco_0289,Synthetic Account 289,acct289.invalid,other,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0290,Synthetic Account 290,acct290.invalid,fintech,1_10,smb,United States,AMER,tier_3
+hsco_0291,Synthetic Account 291,acct291.invalid,other,11_50,smb,United States,AMER,tier_3
+hsco_0292,Synthetic Account 292,acct292.invalid,fintech,51_200,mid-market,United States,AMER,tier_2
+hsco_0293,Synthetic Account 293,acct293.invalid,payments,51_200,mid-market,Singapore,APAC,tier_2
+hsco_0294,Synthetic Account 294,acct294.invalid,manufacturing,51_200,mid-market,Singapore,APAC,tier_2
+hsco_0295,Synthetic Account 295,acct295.invalid,fintech,11_50,smb,United States,AMER,tier_3
+hsco_0296,Synthetic Account 296,acct296.invalid,saas,1001_5000,enterprise,France,EMEA,tier_1
+hsco_0297,Synthetic Account 297,acct297.invalid,saas,11_50,smb,Brazil,LATAM,tier_3
+hsco_0298,Synthetic Account 298,acct298.invalid,fintech,51_200,mid-market,United States,AMER,tier_2
+hsco_0299,Synthetic Account 299,acct299.invalid,fintech,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0300,Synthetic Account 300,acct300.invalid,payments,11_50,smb,Netherlands,EMEA,tier_3
+hsco_0301,Synthetic Account 301,acct301.invalid,manufacturing,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0302,Synthetic Account 302,acct302.invalid,retail,51_200,mid-market,India,APAC,tier_2
+hsco_0303,Synthetic Account 303,acct303.invalid,payments,51_200,mid-market,Brazil,LATAM,tier_2
+hsco_0304,Synthetic Account 304,acct304.invalid,manufacturing,1001_5000,enterprise,United Kingdom,EMEA,tier_1
+hsco_0305,Synthetic Account 305,acct305.invalid,retail,51_200,mid-market,France,EMEA,tier_2
+hsco_0306,Synthetic Account 306,acct306.invalid,healthcare,51_200,mid-market,Japan,APAC,tier_2
+hsco_0307,Synthetic Account 307,acct307.invalid,saas,1001_5000,enterprise,United Kingdom,EMEA,tier_1
+hsco_0308,Synthetic Account 308,acct308.invalid,healthcare,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0309,Synthetic Account 309,acct309.invalid,other,1001_5000,enterprise,Nigeria,EMEA,tier_1
+hsco_0310,Synthetic Account 310,acct310.invalid,retail,1_10,smb,United States,AMER,tier_3
+hsco_0311,Synthetic Account 311,acct311.invalid,manufacturing,51_200,mid-market,Netherlands,EMEA,tier_2
+hsco_0312,Synthetic Account 312,acct312.invalid,retail,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0313,Synthetic Account 313,acct313.invalid,retail,51_200,mid-market,United States,AMER,tier_2
+hsco_0314,Synthetic Account 314,acct314.invalid,payments,201_1000,mid-market,India,APAC,tier_2
+hsco_0315,Synthetic Account 315,acct315.invalid,other,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0316,Synthetic Account 316,acct316.invalid,manufacturing,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0317,Synthetic Account 317,acct317.invalid,payments,51_200,mid-market,United States,AMER,tier_2
+hsco_0318,Synthetic Account 318,acct318.invalid,other,51_200,mid-market,Japan,APAC,tier_2
+hsco_0319,Synthetic Account 319,acct319.invalid,retail,11_50,smb,Canada,AMER,tier_3
+hsco_0320,Synthetic Account 320,acct320.invalid,payments,11_50,smb,Nigeria,EMEA,tier_3
+hsco_0321,Synthetic Account 321,acct321.invalid,saas,1_10,smb,United States,AMER,tier_3
+hsco_0322,Synthetic Account 322,acct322.invalid,retail,201_1000,mid-market,United States,AMER,tier_2
+hsco_0323,Synthetic Account 323,acct323.invalid,payments,11_50,smb,United States,AMER,tier_3
+hsco_0324,Synthetic Account 324,acct324.invalid,retail,201_1000,mid-market,Australia,APAC,tier_2
+hsco_0325,Synthetic Account 325,acct325.invalid,other,201_1000,mid-market,Germany,EMEA,tier_2
+hsco_0326,Synthetic Account 326,acct326.invalid,fintech,11_50,smb,Germany,EMEA,tier_3
+hsco_0327,Synthetic Account 327,acct327.invalid,fintech,11_50,smb,United States,AMER,tier_3
+hsco_0328,Synthetic Account 328,acct328.invalid,other,51_200,mid-market,Japan,APAC,tier_2
+hsco_0329,Synthetic Account 329,acct329.invalid,manufacturing,51_200,mid-market,France,EMEA,tier_2
+hsco_0330,Synthetic Account 330,acct330.invalid,other,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0331,Synthetic Account 331,acct331.invalid,retail,1001_5000,enterprise,United Kingdom,EMEA,tier_1
+hsco_0332,Synthetic Account 332,acct332.invalid,other,1_10,smb,United Kingdom,EMEA,tier_3
+hsco_0333,Synthetic Account 333,acct333.invalid,other,1_10,smb,United States,AMER,tier_3
+hsco_0334,Synthetic Account 334,acct334.invalid,healthcare,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0335,Synthetic Account 335,acct335.invalid,healthcare,51_200,mid-market,Australia,APAC,tier_2
+hsco_0336,Synthetic Account 336,acct336.invalid,saas,201_1000,mid-market,United States,AMER,tier_2
+hsco_0337,Synthetic Account 337,acct337.invalid,saas,11_50,smb,Australia,APAC,tier_3
+hsco_0338,Synthetic Account 338,acct338.invalid,saas,51_200,mid-market,Netherlands,EMEA,tier_2
+hsco_0339,Synthetic Account 339,acct339.invalid,retail,11_50,smb,Netherlands,EMEA,tier_3
+hsco_0340,Synthetic Account 340,acct340.invalid,healthcare,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0341,Synthetic Account 341,acct341.invalid,retail,11_50,smb,United States,AMER,tier_3
+hsco_0342,Synthetic Account 342,acct342.invalid,manufacturing,201_1000,mid-market,Singapore,APAC,tier_2
+hsco_0343,Synthetic Account 343,acct343.invalid,saas,51_200,mid-market,India,APAC,tier_2
+hsco_0344,Synthetic Account 344,acct344.invalid,fintech,51_200,mid-market,India,APAC,tier_2
+hsco_0345,Synthetic Account 345,acct345.invalid,payments,201_1000,mid-market,United States,AMER,tier_2
+hsco_0346,Synthetic Account 346,acct346.invalid,manufacturing,51_200,mid-market,United States,AMER,tier_2
+hsco_0347,Synthetic Account 347,acct347.invalid,healthcare,11_50,smb,United States,AMER,tier_3
+hsco_0348,Synthetic Account 348,acct348.invalid,retail,1_10,smb,United States,AMER,tier_3
+hsco_0349,Synthetic Account 349,acct349.invalid,fintech,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0350,Synthetic Account 350,acct350.invalid,manufacturing,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0351,Synthetic Account 351,acct351.invalid,fintech,11_50,smb,United States,AMER,tier_3
+hsco_0352,Synthetic Account 352,acct352.invalid,fintech,51_200,mid-market,Canada,AMER,tier_2
+hsco_0353,Synthetic Account 353,acct353.invalid,payments,201_1000,mid-market,United States,AMER,tier_2
+hsco_0354,Synthetic Account 354,acct354.invalid,fintech,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0355,Synthetic Account 355,acct355.invalid,saas,1_10,smb,United Kingdom,EMEA,tier_3
+hsco_0356,Synthetic Account 356,acct356.invalid,payments,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0357,Synthetic Account 357,acct357.invalid,payments,201_1000,mid-market,United States,AMER,tier_2
+hsco_0358,Synthetic Account 358,acct358.invalid,saas,51_200,mid-market,United States,AMER,tier_2
+hsco_0359,Synthetic Account 359,acct359.invalid,healthcare,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0360,Synthetic Account 360,acct360.invalid,payments,201_1000,mid-market,United States,AMER,tier_2
+hsco_0361,Synthetic Account 361,acct361.invalid,other,1_10,smb,United States,AMER,tier_3
+hsco_0362,Synthetic Account 362,acct362.invalid,saas,51_200,mid-market,United States,AMER,tier_2
+hsco_0363,Synthetic Account 363,acct363.invalid,retail,201_1000,mid-market,United States,AMER,tier_2
+hsco_0364,Synthetic Account 364,acct364.invalid,manufacturing,11_50,smb,Singapore,APAC,tier_3
+hsco_0365,Synthetic Account 365,acct365.invalid,saas,201_1000,mid-market,United States,AMER,tier_2
+hsco_0366,Synthetic Account 366,acct366.invalid,fintech,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0367,Synthetic Account 367,acct367.invalid,payments,51_200,mid-market,United States,AMER,tier_2
+hsco_0368,Synthetic Account 368,acct368.invalid,payments,51_200,mid-market,Canada,AMER,tier_2
+hsco_0369,Synthetic Account 369,acct369.invalid,saas,201_1000,mid-market,United Kingdom,EMEA,tier_2
+hsco_0370,Synthetic Account 370,acct370.invalid,fintech,1001_5000,enterprise,Nigeria,EMEA,tier_1
+hsco_0371,Synthetic Account 371,acct371.invalid,saas,51_200,mid-market,Canada,AMER,tier_2
+hsco_0372,Synthetic Account 372,acct372.invalid,healthcare,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0373,Synthetic Account 373,acct373.invalid,manufacturing,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0374,Synthetic Account 374,acct374.invalid,manufacturing,1001_5000,enterprise,India,APAC,tier_1
+hsco_0375,Synthetic Account 375,acct375.invalid,fintech,1001_5000,enterprise,United States,AMER,tier_1
+hsco_0376,Synthetic Account 376,acct376.invalid,manufacturing,51_200,mid-market,Germany,EMEA,tier_2
+hsco_0377,Synthetic Account 377,acct377.invalid,retail,201_1000,mid-market,Brazil,LATAM,tier_2
+hsco_0378,Synthetic Account 378,acct378.invalid,payments,51_200,mid-market,Australia,APAC,tier_2
+hsco_0379,Synthetic Account 379,acct379.invalid,payments,1001_5000,enterprise,Netherlands,EMEA,tier_1
+hsco_0380,Synthetic Account 380,acct380.invalid,saas,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0381,Synthetic Account 381,acct381.invalid,saas,201_1000,mid-market,United States,AMER,tier_2
+hsco_0382,Synthetic Account 382,acct382.invalid,payments,11_50,smb,Germany,EMEA,tier_3
+hsco_0383,Synthetic Account 383,acct383.invalid,fintech,5000_plus,enterprise,United States,AMER,tier_1
+hsco_0384,Synthetic Account 384,acct384.invalid,retail,11_50,smb,Singapore,APAC,tier_3
+hsco_0385,Synthetic Account 385,acct385.invalid,healthcare,201_1000,mid-market,Mexico,LATAM,tier_2
+hsco_0386,Synthetic Account 386,acct386.invalid,other,201_1000,mid-market,United States,AMER,tier_2
+hsco_0387,Synthetic Account 387,acct387.invalid,retail,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0388,Synthetic Account 388,acct388.invalid,saas,51_200,mid-market,United States,AMER,tier_2
+hsco_0389,Synthetic Account 389,acct389.invalid,saas,201_1000,mid-market,Netherlands,EMEA,tier_2
+hsco_0390,Synthetic Account 390,acct390.invalid,saas,201_1000,mid-market,Netherlands,EMEA,tier_2
+hsco_0391,Synthetic Account 391,acct391.invalid,payments,51_200,mid-market,Mexico,LATAM,tier_2
+hsco_0392,Synthetic Account 392,acct392.invalid,manufacturing,11_50,smb,United States,AMER,tier_3
+hsco_0393,Synthetic Account 393,acct393.invalid,other,11_50,smb,United States,AMER,tier_3
+hsco_0394,Synthetic Account 394,acct394.invalid,saas,11_50,smb,United States,AMER,tier_3
+hsco_0395,Synthetic Account 395,acct395.invalid,retail,51_200,mid-market,France,EMEA,tier_2
+hsco_0396,Synthetic Account 396,acct396.invalid,saas,11_50,smb,United Kingdom,EMEA,tier_3
+hsco_0397,Synthetic Account 397,acct397.invalid,other,51_200,mid-market,United Kingdom,EMEA,tier_2
+hsco_0398,Synthetic Account 398,acct398.invalid,other,51_200,mid-market,United States,AMER,tier_2
+hsco_0399,Synthetic Account 399,acct399.invalid,other,1_10,smb,United Kingdom,EMEA,tier_3
+hsco_0400,Synthetic Account 400,acct400.invalid,fintech,51_200,mid-market,United Kingdom,EMEA,tier_2
